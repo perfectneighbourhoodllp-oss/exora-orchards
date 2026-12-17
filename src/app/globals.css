@@ -848,7 +848,7 @@ em.accent,
   color: var(--gold-700);
 }
 .usp__title {
-  font-weight: 800;
+  font-weight: 500;
   color: var(--wine-800);
   font-size: var(--fs-base);
   margin-bottom: 0.3rem;
@@ -1589,10 +1589,12 @@ input[type="range"] {
   align-items: center;
   gap: 1.5rem;
   padding: 1.25rem 0;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-variation-settings: "opsz" 24;
   font-size: var(--fs-lg);
   color: var(--wine-800);
-  line-height: 1.4;
+  line-height: 1.35;
 }
 .faq summary::-webkit-details-marker {
   display: none;
@@ -2931,7 +2933,7 @@ input[type="range"] {
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--cream-200);
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--ink-900);
 }
 .glance__rows > :last-child {
@@ -2951,6 +2953,7 @@ input[type="range"] {
   font-size: 0.82rem;
 }
 .glance__rows--check > li {
+  font-weight: 400;
   justify-content: flex-start;
   align-items: flex-start;
   gap: 0.65rem;
