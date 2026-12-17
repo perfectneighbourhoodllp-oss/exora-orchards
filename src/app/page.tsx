@@ -25,7 +25,7 @@ const homeFaqs = [
   "Who do I buy the land from, and who holds the title?",
   "How does the 70:30 share work?",
   "Are returns assured or guaranteed?",
-  "Is there an annual maintenance fee from Year 2?",
+  "Is there an annual maintenance fee from Year 3?",
   "Is the income tax-free?",
   "What is the lock-in, and what are my options after it?",
 ].map((q) => allFaqs.find((f) => f.q === q)!);
@@ -90,7 +90,7 @@ export default function Home() {
         <div className="container split split--reverse">
           <Reveal>
             <div className="media-frame" style={{ aspectRatio: "5 / 4" }}>
-              <Image src="/images/aerial-2.jpg" alt="Landscape around the Penukonda orchard with hills on the horizon" fill sizes="(max-width: 960px) 100vw, 600px" />
+              <Image src="/images/why/nh44-corridor.jpg" alt="A four-lane highway curving past an industrial park and farmland near Penukonda" fill sizes="(max-width: 960px) 100vw, 600px" style={{ objectPosition: "50% 45%" }} />
               <span className="media-frame__tag">NH-44 Bengaluru–Hyderabad corridor</span>
             </div>
           </Reveal>

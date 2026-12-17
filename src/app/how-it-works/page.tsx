@@ -74,7 +74,7 @@ export default function HowItWorks() {
             <Reveal className="card" delay={80}>
               <div className="usp__value">2</div>
               <h3>Payments, then none</h3>
-              <p>Land to the farmer; development and the first year of care to us. From Year 2, farm costs come out of harvest proceeds, not your pocket.</p>
+              <p>Land to the farmer; development and the first two years of care to us. From Year 3, farm costs come out of harvest proceeds, not your pocket.</p>
             </Reveal>
             <Reveal className="card" delay={160}>
               <div className="usp__value">{site.farm.lockInYears} yrs</div>

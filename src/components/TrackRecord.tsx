@@ -9,7 +9,7 @@ const stats = [
 const done = [
   "Plots surveyed and pit-marked on the ground",
   "Bore-to-plot pipelines and drip lines laid",
-  "Saplings planted and tended by our own farm team",
+  "Saplings planted and tended by our farm team",
 ];
 
 /** Homepage proof: our first managed-farmland project, Exora Farms. */
