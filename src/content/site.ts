@@ -109,11 +109,14 @@ export const site = {
   ],
   amenities: [
     {
-      group: "Farm hospitality",
+      group: "Inside the eco-village",
       items: [
-        { icon: "cottage", title: "Cottages and lifestyle luxury", body: "Well-appointed cottages set among the orchard rows, so a site visit becomes a relaxed weekend with the family." },
-        { icon: "members", title: "Lifetime farm-retreat access", body: "Lifetime access to the farm retreat at the orchard for you and your family, every time you visit your land." },
-        { icon: "learn", title: "Children's farm learning centre", body: "A hands-on experimental centre where children learn how food is grown, from seed and soil to harvest." },
+        { icon: "cottage", title: "Farm stays", body: "Stilt houses, villas and wooden cottages among the trees." },
+        { icon: "cup", title: "Farm café", body: "Farm-fresh food and a place to unwind after a day outdoors." },
+        { icon: "biopool", title: "Ponds and greens", body: "Water, shade and open lawns across the estate." },
+        { icon: "milk", title: "Farm dairy", body: "Fresh milk from our own dairy. Feed and care for the cows with our team." },
+        { icon: "learn", title: "Hands-on farm days", body: "Plant, prune and pick your own fruit with our team." },
+        { icon: "play", title: "Kids' experiences", body: "A real farm school for children, away from screens." },
       ],
     },
   ],

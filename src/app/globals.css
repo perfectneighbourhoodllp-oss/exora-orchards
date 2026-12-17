@@ -95,18 +95,24 @@ button {
   cursor: pointer;
 }
 
+/* Headings follow the brochure: Fraunces Light at a text optical size, so letters stay open
+   and the italic highlight words are plain rather than swashed. */
 h1,
 h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.015em;
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   margin: 0 0 0.5em;
   color: var(--wine-800);
-  font-variation-settings: "opsz" 96;
+  font-variation-settings: "opsz" 24;
   text-wrap: balance;
+}
+h3,
+h4 {
+  font-weight: 400;
 }
 
 h1 {
@@ -2755,6 +2761,12 @@ input[type="range"] {
   gap: 1rem;
   align-items: start;
 }
+@media (min-width: 761px) {
+  .amenity-list--two {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.75rem;
+  }
+}
 .amenity-list .icon-badge {
   margin: 0;
 }
@@ -4753,4 +4765,20 @@ table.data--prose thead th {
 .section > .container > :last-child,
 .section > .container > * > :last-child {
   margin-bottom: 0;
+}
+
+/* Big display numbers match the brochure's light figures. */
+.usp__value,
+.hero__stat strong,
+.step__num,
+.stat strong,
+.track__stats dt,
+.grade__letter,
+.calc__big {
+  font-weight: 300;
+  font-variation-settings: "opsz" 24;
+}
+
+.nowrap {
+  white-space: nowrap;
 }

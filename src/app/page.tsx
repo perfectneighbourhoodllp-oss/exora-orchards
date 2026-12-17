@@ -45,10 +45,11 @@ export default function Home() {
           <div className="hero__copy">
           <span className="eyebrow"><span><span className="m-hide">Managed </span>pomegranate farmland<span className="hero__eyebrow-sep"> · </span><span className="hero__eyebrow-place">Penukonda, AP</span></span></span>
           <h1 id="hero-title">
-            Own it. Grow it. <em>Live it.</em>
+            <span className="nowrap">Own it. Grow it.</span>{" "}<br />
+            <em>Live it.</em>
           </h1>
           <p className="hero__lead">
-            Registered farmland in your name on NH-44, 120&nbsp;km from Bengaluru Airport.<span className="m-hide"> A Bhagwa pomegranate orchard planted, protected and sold for you, and a farm retreat to escape to whenever you visit.</span>
+            Registered farmland in your name on NH-44, 120&nbsp;km from Bengaluru Airport.<span className="m-hide"> A Bhagwa pomegranate orchard planted, protected and sold for you, and an eco-village to escape to whenever you visit.</span>
           </p>
           <div className="btn-row">
             <a href="#hero-form" className="btn btn--gold hero__mobile-cta">Book a site visit <IconArrow /></a>
@@ -59,7 +60,7 @@ export default function Home() {
           </div>
           <div className="hero__stats">
             <div className="hero__stat"><strong>{site.farm.acres}</strong><span>acres, one contiguous orchard</span></div>
-            <div className="hero__stat"><strong>Lifetime</strong><span>farm retreat access for your family</span></div>
+            <div className="hero__stat"><strong>Lifetime</strong><span>eco-village access for your family</span></div>
             <div className="hero__stat"><strong>Year {site.farm.firstHarvestYear}</strong><span>first harvest, every year after</span></div>
             <div className="hero__stat"><strong>Tax-free*</strong><span>qualifying agricultural income</span></div>
           </div>

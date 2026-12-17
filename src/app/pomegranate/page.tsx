@@ -33,7 +33,7 @@ export default function Pomegranate() {
             <ul className="check-list">
               <li><span><strong>Travels well.</strong> A glossy, thick rind that survives long-distance freight and export.</span></li>
               <li><span><strong>Keeps well.</strong> About two months of cold-storage life at 5°C, so we can sell into better prices.</span></li>
-              <li><span><strong>Bears early, every year.</strong> First commercial crop in Year 2, then one managed harvest a year for 15+ years.</span></li>
+              <li><span><strong>Bears early, every year.</strong> First commercial crop in Year 2, then harvests across three planned seasons for 15+ years.</span></li>
               <li><span><strong>Thrifty with water.</strong> On drip, pomegranate needs far less water than banana, sugarcane or paddy.</span></li>
             </ul>
           </Reveal>

@@ -24,31 +24,32 @@ const icons: Record<string, React.ReactNode> = {
   palette: svg(<><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.3-1.1-1.6-1.1-2.7 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-3.9-4-7.1-9-7.1z" /><path d="M7.5 11h.01M10 7.5h.01M14.5 7.5h.01" strokeWidth="2.6" /></>),
   target: svg(<><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.5" /></>),
   fire: svg(<><path d="M12 21c-3.5 0-6-2.4-6-5.6 0-3.4 2.6-5 3.4-8.4 1.6 1.1 2.6 2.6 2.8 4.4 1-.7 1.6-1.8 1.8-3 2.4 1.8 4 4.2 4 7 0 3.2-2.5 5.6-6 5.6z" /><path d="M4 21h16" /></>),
+  milk: svg(<><path d="M9 2h6v3l2 3v12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V8l2-3z" /><path d="M7 12h10" /></>),
   tent: svg(<><path d="M12 3L2 21h20z" /><path d="M12 3v18" /><path d="M9 21l3-6 3 6" /></>),
 };
 
-/** Shared owner amenities: farm hospitality, optionally followed by the full amenity grid. */
+/** The 2-acre eco-village inside the estate, optionally followed by the full amenity grid. */
 export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; grid?: boolean }) {
   return (
     <section className={`section${tone ? ` section--${tone}` : ""}`} id="amenities" aria-labelledby="amenities-title">
       <div className="container split">
         <Reveal>
           <div className="media-frame" style={{ aspectRatio: "5 / 4" }}>
-            <Image src="/images/aerial-4.jpg" alt="Stay cottages set within the orchard at Exora Orchards" fill sizes="(max-width: 960px) 100vw, 600px" />
+            <Image src="/images/aerial-4.jpg" alt="Stay cottages set within the orchard at the Exora Orchards eco-village" fill sizes="(max-width: 960px) 100vw, 600px" />
           </div>
         </Reveal>
         <Reveal>
-          <span className="eyebrow">Life at the orchard</span>
+          <span className="eyebrow">More than an orchard</span>
           <h2 id="amenities-title">
-            Your land is <em className="accent">also your weekend</em>
+            The eco-village <em className="accent">stay</em>
           </h2>
           <p className="lead">
-            Plots stay fully under orchard, so farm hospitality sits on its own common parcel: a place to stay, learn and unwind whenever you visit your land.
+            A 2-acre farm-life village inside the estate, so your orchard is a place you visit, not just a line in your portfolio.
           </p>
           {site.amenities.map((g) => (
             <div className="amenity-group" key={g.group}>
               <p className="amenity-group__label">{g.group}</p>
-              <ul className="amenity-list">
+              <ul className="amenity-list amenity-list--two">
                 {g.items.map((a) => (
                   <li key={a.title}>
                     <span className="icon-badge">{icons[a.icon]}</span>
@@ -61,7 +62,7 @@ export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; gri
               </ul>
             </div>
           ))}
-          <p className="footnote">Shared by Exora Orchards owners. Stays are booked in advance; usage terms are set out in your farm management agreement.</p>
+          <p className="footnote">Stays are shared by default; exclusive stays on request. The eco-village is being developed, and usage terms are set out in your farm management agreement.</p>
         </Reveal>
       </div>
 

@@ -99,7 +99,7 @@ Exora Orchards is designed around these risks. The site at Penukonda is semi-ari
 
 - Certified disease-free tissue-culture Bhagwa plants only
 - Wide 4.5 m × 3 m spacing on raised beds with drip irrigation, so the canopy and soil surface stay drier
-- One managed crop a year, with hasta bahar preferred so fruit develops in the dry season
+- Three planned harvest seasons (Ambe, Mrig and Hasta Bahar), with each crop timed and protected against the wettest weeks
 - A spray and sanitation calendar based on ICAR-NRCP guidance, including rest-period pruning, debris destruction and tool disinfection
 - Daily scouting, so infected parts are removed early
 - Fruit bagging to protect fruit quality

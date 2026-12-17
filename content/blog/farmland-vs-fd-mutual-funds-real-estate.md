@@ -14,7 +14,7 @@ faqs:
   - q: "How much do I need to invest in managed farmland?"
     a: "At Exora Orchards, plots come in ½, 1 and 2 acre sizes, so the amount depends on the plot and the all-in price per acre. Our team can share current pricing on a call or site visit."
   - q: "Does farmland give rental-style monthly income?"
-    a: "No. A fruit orchard pays once a year, after the harvest is sold and costs are recovered. The first harvest comes in Year 2, so the first year pays nothing."
+    a: "No. A fruit orchard pays after each harvest season, once the fruit is sold and costs are recovered. The first harvest comes in Year 2, so the first year pays nothing."
 ---
 
 Farmland vs real estate investment is not a contest with one winner. A fixed deposit gives certainty, equity mutual funds give long-term growth with liquidity, and a city flat gives rent you can see. Managed farmland offers something different: a registered asset you own and can visit, plus a share of farm income. But it is less liquid and riskier than most people assume.
@@ -52,7 +52,7 @@ This guide compares five options side by side, including where farmland loses.
 | | FD | Equity mutual fund | Direct shares | Residential property | Managed farmland |
 |---|---|---|---|---|---|
 | **Typical return** | 6.05–6.40% (SBI, 1–10 yrs) | Market-linked; Nifty 50 TRI ~12% since 1995, 6.4% over 5 yrs | Market-linked; depends entirely on your picks | ~3.6–4.6% gross rent (Hyd, Blr) + any price change | Projected 10–15% income at full bearing (base case) + any land value change |
-| **Income pattern** | Fixed, monthly or at maturity | None unless you redeem | Occasional dividends | Monthly rent | Once a year after harvest, from Year 2 |
+| **Income pattern** | Fixed, monthly or at maturity | None unless you redeem | Occasional dividends | Monthly rent | After each harvest season, from Year 2 |
 | **Can income be zero?** | No | Yes (no income by design) | Yes | Yes, if vacant | Yes, in a severe year |
 | **Tax** | Interest taxed at your slab | LTCG 12.5% above ₹1.25 lakh; STCG 20% | Same as equity funds | Rent at slab; LTCG on sale | Farm income exempt, but partial integration applies; land gains depend on location |
 | **Liquidity** | High (small penalty to break) | High (a few working days) | High (market hours) | Low (months to sell) | Low (5-year lock-in, then resale or buy-back per agreement) |

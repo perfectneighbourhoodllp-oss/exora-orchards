@@ -73,7 +73,7 @@ export const risks = [
   {
     risk: "Bacterial blight & wilt",
     means: "The most serious pomegranate diseases in India. A bad outbreak can take most of a season's crop.",
-    manage: "Certified disease-free saplings, wide spacing, a single dry-season crop, tree wrapping protection cover, strict spray and sanitation schedule, with soil and plant health led by our microbiologist.",
+    manage: "Certified disease-free saplings, wide spacing, Bahar timing planned around rainfall and blight risk, tree wrapping protection cover, strict spray and sanitation schedule, with soil and plant health led by our microbiologist.",
   },
   {
     risk: "Water",
@@ -143,7 +143,7 @@ export const pomegranateReasons = [
   { title: "Premium, year-round demand", body: "A superfood in Indian kitchens, juice bars and quick-commerce apps, with arils, juice and anardana absorbing off-grade fruit." },
   { title: "A widening export door", body: "The US and Australia opened in 2023–24, and sea freight now works with ~60-day shelf life under cold chain." },
   { title: "Andhra Pradesh is a top-3 state", body: "AP grew 2.62 lakh tonnes in 2023–24, ahead of Karnataka, so traders, labour and inputs are already local." },
-  { title: "Strategic harvest (Bahar) selection for higher return", body: "We select a Bahar to target favourable market windows, balancing fruit prices, water availability and orchard health." },
+  { title: "Three planned harvest seasons", body: "Ambe, Mrig and Hasta Bahar crops bring fruit to market in Jun–Aug, Nov–Jan and Feb–Apr, each timed for prices, water availability and orchard health." },
 ];
 
 export const marketSources = [

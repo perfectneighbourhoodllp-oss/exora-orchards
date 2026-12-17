@@ -7,6 +7,7 @@ const orchard = [
   { k: "Location", v: "Penukonda, NH-44" },
   { k: "Bengaluru Airport", v: "120 km" },
   { k: "Crop", v: "Bhagwa pomegranate" },
+  { k: "Harvest seasons", v: "Three a year" },
   { k: "Trees", v: "~300 an acre" },
   { k: "First harvest", v: `Year ${site.farm.firstHarvestYear}` },
 ];

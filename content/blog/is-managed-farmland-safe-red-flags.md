@@ -110,7 +110,7 @@ A clean structure protects your ownership. It does not protect your income. With
 - **Price crashes** at the mandi
 - **Operator risk**, if the farm team does a poor job
 
-Exora uses clean tissue-culture plants, wide spacing, a single dry-season crop, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Exora](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
+Exora uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Exora](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
 
 ## Conclusion
 

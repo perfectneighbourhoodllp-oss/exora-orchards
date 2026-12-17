@@ -159,13 +159,13 @@ export function MarketSources() {
 export function BaharSystem() {
   return (
         <Reveal className="mt-3">
-          <h3>The Bahar system: choosing the harvest season</h3>
-          <p>Bahar is the planned flowering cycle used to time a pomegranate crop. We take one managed crop per block each year, selecting the cycle for market demand, water availability and orchard health.</p>
+          <h3>Three harvest seasons</h3>
+          <p>Bahar is the planned flowering cycle used to time a pomegranate crop. The orchard is planned across all three Bahars, so fruit reaches the market in three seasons of the year, with each crop timed for market demand, water availability and orchard health.</p>
           <div className="grid grid-3">
             {[
               { name: "Ambe Bahar", months: "Jun–Aug" },
-              { name: "Mrig Bahar", months: "Dec–Feb" },
-              { name: "Hasta Bahar", months: "Mar–Apr" },
+              { name: "Mrig Bahar", months: "Nov–Jan" },
+              { name: "Hasta Bahar", months: "Feb–Apr" },
             ].map((season) => (
               <article className="card" key={season.name}>
                 <h4>{season.name}</h4>
