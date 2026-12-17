@@ -1,8 +1,10 @@
 import { NextResponse } from "next/server";
 
+const LMS_INTAKE_URL = process.env.LMS_INTAKE_URL || "https://lms-be-9teh.onrender.com/api/intake";
+
 /**
- * Receives site-visit enquiries. Forwards them as JSON to LEAD_WEBHOOK_URL
- * (CRM, Apps Script, n8n…) when configured; otherwise logs them server-side.
+ * Receives site-visit enquiries. Sends them to our LMS (CRM) when LMS_INTAKE_KEY is set,
+ * and as JSON to LEAD_WEBHOOK_URL (Apps Script, n8n…) when that is set; otherwise logs them server-side.
  */
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -35,13 +37,38 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: "validation" }, { status: 422 });
   }
 
+  const lmsKey = process.env.LMS_INTAKE_KEY;
   const webhook = process.env.LEAD_WEBHOOK_URL;
+
+  if (lmsKey) {
+    // The LMS takes name, phone, email and a free-text message, so the form's extra answers go in the message.
+    const message = [
+      `Project: ${lead.project}`,
+      lead.acres && `Acres: ${lead.acres}`,
+      lead.visit && `Preferred visit: ${lead.visit}`,
+      lead.plot && `Plot: ${lead.plot}`,
+      `Form: ${lead.source}`,
+      lead.page && `Page: ${lead.page}`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+    const res = await fetch(LMS_INTAKE_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-api-key": lmsKey },
+      body: JSON.stringify({ name: lead.name, phone: lead.phone, email: lead.email, message }),
+    }).catch(() => null);
+    if (!res?.ok) {
+      console.error("[lead] LMS intake failed", res?.status, JSON.stringify(lead));
+      return NextResponse.json({ ok: false, error: "upstream" }, { status: 502 });
+    }
+  }
+
   if (webhook) {
     const res = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(lead) }).catch(() => null);
     if (!res?.ok) return NextResponse.json({ ok: false, error: "upstream" }, { status: 502 });
-  } else {
-    console.info("[lead]", JSON.stringify(lead));
   }
+
+  if (!lmsKey && !webhook) console.info("[lead]", JSON.stringify(lead));
 
   return NextResponse.json({ ok: true });
 }
