@@ -35,7 +35,7 @@ export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; gri
       <div className="container split">
         <Reveal>
           <div className="media-frame" style={{ aspectRatio: "5 / 4" }}>
-            <Image src="/images/aerial-4.jpg" alt="Stay cottages set within the orchard at the Exora Orchards eco-village" fill sizes="(max-width: 960px) 100vw, 600px" />
+            <Image src="/images/eco-village.jpg" alt="The eco-village: villa, stilt house, café, pool, farm dairy, vegetable beds and a playing field among the orchard" fill sizes="(max-width: 960px) 100vw, 600px" />
           </div>
         </Reveal>
         <Reveal>
