@@ -11,6 +11,7 @@ import { Amenities } from "@/components/Amenities";
 import { AssetClasses } from "@/components/AssetClasses";
 import { FarmGallery } from "@/components/FarmGallery";
 import { Glance } from "@/components/Glance";
+import { SalesChannels } from "@/components/SalesChannels";
 import { TrackRecord } from "@/components/TrackRecord";
 import { WhyManaged } from "@/components/WhyManaged";
 import { LeadForm } from "@/components/LeadForm";
@@ -83,7 +84,10 @@ export default function Home() {
       {/* 6 · Track record */}
       <TrackRecord />
 
-      {/* 7 · Gallery: produce from our existing farms */}
+      {/* 7 · Sales channels */}
+      <SalesChannels />
+
+      {/* 8 · Gallery: produce from our existing farms */}
       <FarmGallery />
 
       {/* 8 · Location */}

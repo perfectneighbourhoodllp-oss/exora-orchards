@@ -4806,3 +4806,56 @@ table.data--prose thead th {
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
+
+/* Homepage: sales channel logos */
+.channels {
+  background: var(--white);
+  border: 1px solid var(--cream-200);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 1rem + 2vw, 3rem);
+}
+.channels__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1.25rem, 1rem + 1.5vw, 2.5rem) clamp(1rem, 0.5rem + 2vw, 3rem);
+  align-items: center;
+}
+.channels__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+}
+.channels__item img {
+  width: 100%;
+  max-width: 150px;
+  height: 64px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+@media (max-width: 760px) {
+  .channels__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .channels__item {
+    height: 64px;
+  }
+  .channels__item img {
+    max-width: 130px;
+    height: 52px;
+  }
+}
+.channels__item--sm img {
+  max-width: 110px;
+  height: 44px;
+}
+@media (max-width: 760px) {
+  .channels__item--sm img {
+    max-width: 96px;
+    height: 38px;
+  }
+}
