@@ -20,7 +20,7 @@ const assets: Asset[] = [
   },
   {
     key: "exora", name: "Managed farmland", sub: "Exora Orchards", icon: <IconLeaf />, featured: true,
-    growth: { label: "6–8%", pct: 7 }, income: { label: site.claims.incomeRange, pct: 12.5 }, tax: "Tax-efficient farm income",
+    growth: { label: "6–10%", pct: 8 }, income: { label: site.claims.incomeRange, pct: 12.5 }, tax: "Tax-efficient farm income",
   },
   {
     key: "funds", name: "Mutual funds", sub: "Equity funds",
