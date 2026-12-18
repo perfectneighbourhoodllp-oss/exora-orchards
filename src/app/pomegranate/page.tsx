@@ -9,7 +9,7 @@ import { pageMeta } from "@/content/meta";
 
 export const metadata = pageMeta(
   "Why Pomegranate: Crop, Market & Export Growth",
-  "Why Exora Orchards grows Bhagwa pomegranate: India grew about 2.82 million MT in 2024–25 (NRCP) and exported USD 69.08 M in 2023–24, with new US and Australia sea routes. ~300 plants per acre, first harvest in Year 2, 15+ years of bearing.",
+  "Why we grow Bhagwa pomegranate: strong demand at home, new US and Australia export routes, three harvest seasons, first harvest in Year 2 and 15+ years of bearing.",
   "/pomegranate",
 );
 

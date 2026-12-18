@@ -3938,7 +3938,7 @@ table.data--compare tbody tr:last-child td.is-exora {
   font-size: var(--fs-sm);
 }
 .toc a {
-  display: inline-block;
+  display: block;
   padding: 0.2rem 0;
   color: var(--wine-800);
 }
@@ -4376,7 +4376,7 @@ table.data--prose thead th {
   border-radius: 0 20px 0 14px;
   background: var(--leaf-600);
   color: var(--white);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;

@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "Location: Penukonda on NH-44",
-  "Exora Orchards is at Penukonda, Sri Sathya Sai district, Andhra Pradesh: on the NH-44 Bengaluru–Hyderabad corridor, ~25 km from Kia India and ~120 km from Bengaluru Airport.",
+  "Exora Orchards is at Penukonda, Andhra Pradesh, on the NH-44 Bengaluru–Hyderabad corridor, ~25 km from Kia India and ~120 km from Bengaluru Airport.",
   "/location",
 );
 

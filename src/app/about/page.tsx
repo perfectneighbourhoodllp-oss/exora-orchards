@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "About Us",
-  "Exora Orchards is the second managed-farmland venture from Perfect Neighbourhood LLP, the team behind Exora Farms. Meet the leadership, including an IIM Mumbai alumnus, and our pomegranate microbiologist.",
+  "Exora Orchards is the second managed-farmland venture from Perfect Neighbourhood LLP, the team behind Exora Farms. Meet our leadership and microbiologist.",
   "/about",
 );
 
@@ -36,7 +36,7 @@ export default function About() {
               We started {site.sisterProject.name}, a {site.sisterProject.detail}, to prove there was a better way: land registered in the buyer's name, one professionally run farm, and income that comes from what the orchard actually grows.
             </p>
             <p>
-              Exora Orchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, an annual harvest and honesty about risk, because in a category full of 18% promises, transparency is the premium.
+              Exora Orchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
             </p>
           </Reveal>
         </div>

@@ -2,7 +2,7 @@ import { PageHero } from "@/components/PageHero";
 import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
 
-export const metadata = pageMeta("Privacy Policy", "How Exora Orchards collects, uses and protects your personal data.", "/privacy");
+export const metadata = pageMeta("Privacy Policy", "How Exora Orchards collects, uses and protects the personal data you share through our website, enquiry forms, calls and WhatsApp.", "/privacy");
 
 export default function Privacy() {
   return (

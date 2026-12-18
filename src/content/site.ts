@@ -9,7 +9,7 @@ export const site = {
   shortName: "Exora",
   tagline: "Own it. Grow it. Live it.",
   description:
-    "Own registered pomegranate farmland at Penukonda on NH-44, 120 km from Bengaluru Airport. 100% land title in your name, managed Bhagwa orchard, 70:30 farm-profit share and projected 10–15% annual farm income at full bearing.",
+    "Own registered pomegranate farmland at Penukonda on NH-44. Land in your name, a fully managed Bhagwa orchard, a 70:30 harvest share and an eco-village stay.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.exoraorchards.com").replace(/\/$/, ""),
   locale: "en_IN",
   company: "Perfect Neighbourhood LLP",
