@@ -69,6 +69,18 @@ export const distances = [
   { place: "Hebbal, Bengaluru", value: "~145 km" },
 ];
 
+/** Verified public developments around Penukonda (checked December 2026). */
+export const developments = [
+  { status: "Approved Nov 2026", title: "Kia India second plant", body: "A ₹19,000 crore expansion at Penukonda adding capacity for about 2 lakh cars a year, with around 12,000 jobs including suppliers." },
+  { status: "Under development", title: "BEL defence complex, Palasamudram", body: "Bharat Electronics' Defence Systems Integration Complex on over 900 acres, for building and testing missile systems, radars and defence electronics." },
+  { status: "Open since 2024", title: "NACIN academy, Palasamudram", body: "The Government of India's national training academy for customs, GST and narcotics officers, on a 500-acre campus." },
+  { status: "Planned", title: "SS Hub co-working centre", body: "India's first government-led co-working hub, planned beside NH-44 at Palasamudram to keep skilled young people working close to home." },
+  { status: "Under construction", title: "Bengaluru–Vijayawada corridor (NH-544G)", body: "A six-lane, access-controlled expressway set to cut about 100 km and 3–4 hours from the Bengaluru–Vijayawada drive. Completion is targeted for 2027." },
+  { status: "Ongoing", title: "AMRUT 2.0 water supply", body: "A ₹100.69 crore central–state project building drinking-water infrastructure for Penukonda town, due by March 2028." },
+  { status: "Opened Dec 2026", title: "Berger Paints, Hindupur", body: "A new paint manufacturing facility in Sri Sathya Sai district, set up with an investment of ₹176 crore." },
+  { status: "Dec 2026", title: "₹3,233 crore of new projects", body: "Projects launched across Anantapur and Sri Sathya Sai districts, including Ganeko Three Energy, Pace Digitek, Sky Retreats and Space Fields, expected to create about 2,000 jobs." },
+];
+
 export const risks = [
   {
     risk: "Bacterial blight & wilt",

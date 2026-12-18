@@ -3,7 +3,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { IconPin } from "@/components/Icons";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
-import { climate, distances } from "@/content/data";
+import { climate, developments, distances } from "@/content/data";
 import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
 
@@ -51,6 +51,26 @@ export default function Location() {
               </a>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="section section--cream" aria-labelledby="dev-title">
+        <div className="container">
+          <Reveal className="section-head">
+            <span className="eyebrow">Around Penukonda</span>
+            <h2 id="dev-title">A region on the <em className="accent">rise</em></h2>
+            <p>Industry, defence, education and infrastructure projects are coming up along the <span className="nowrap">NH-44</span> corridor around the orchard.</p>
+          </Reveal>
+          <div className="grid grid-4">
+            {developments.map((d, i) => (
+              <Reveal key={d.title} className="card dev-card" delay={(i % 4) * 60}>
+                <span className="dev-card__status">{d.status}</span>
+                <h3>{d.title}</h3>
+                <p>{d.body}</p>
+              </Reveal>
+            ))}
+          </div>
+          <p className="footnote mt-2">Compiled from government announcements and news reports. Timelines and figures are set by the respective agencies and companies and may change.</p>
         </div>
       </section>
 
