@@ -129,7 +129,7 @@ In a managed-farmland model like Exora Orchards, you buy an identified plot by r
 
 Because the land is yours, it is used for agriculture, and your share comes from selling produce grown on it, this 70% share **should normally qualify as agricultural income**. A few things can change that, such as an agreement that describes the payment as a fixed fee or interest, or income from processing the fruit. So confirm the treatment with a chartered accountant using your actual agreement.
 
-Remember too that any income figure in a managed project is a projection, not a promise. A severe year may pay nothing. See how this compares with other options in [farmland vs FD, mutual funds and real estate](/blog/farmland-vs-fd-mutual-funds-real-estate).
+Remember too that any income figure in a managed project is a projection, and a severe year may pay nothing. See how this compares with other options in [farmland vs FD, mutual funds and real estate](/blog/farmland-vs-fd-mutual-funds-real-estate).
 
 ## Conclusion
 

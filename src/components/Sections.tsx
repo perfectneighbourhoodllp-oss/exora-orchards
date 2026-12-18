@@ -21,7 +21,7 @@ export function UspBand() {
       icon: <IconChart />,
       value: c.incomeRange,
       title: c.incomeLabel,
-      body: "Your 70% share of pooled farm profit at full bearing. Income from your own farmland.",
+      body: "Your 70% share of pooled farm profit. Income from your own farmland.",
     },
     {
       icon: <IconGrad />,

@@ -26,7 +26,7 @@ This guide compares five options side by side, including where farmland loses.
 - SBI FDs pay about 6–6.4% for 1–10 years, with near-certainty but fully taxable interest.
 - The Nifty 50 Total Return Index has compounded about 12% a year since 1995, but only about 6.4% a year over the five years to September 2026.
 - Bengaluru flats yield about 4.6% gross rent, but cost far more than ₹15–50 lakh.
-- Managed farmland's projected income at full bearing is 10–15% (base case), but it can be zero in a severe year and your money is locked in for five years.
+- Managed farmland's projected income is 10–15% a year from Year 3 (base case), but it can be zero in a severe year and your money is locked in for five years.
 - Farmland suits 5+ year money as a diversifier, not as a replacement for FDs or equity.
 
 ## The five options in one line each
@@ -45,13 +45,13 @@ This guide compares five options side by side, including where farmland loses.
 
 **Residential property.** According to ANAROCK data [reported by Business Today](https://www.businesstoday.in/personal-finance/real-estate/story/top-housing-markets-deliver-up-to-125-price-appreciation-rental-yields-rise-by-100-bps-anarock-547053-2026-08-04) in August 2026, Bengaluru's average rental yield rose to 4.6% and Hyderabad's to 3.6% by Q2 2026. These are gross yields, before maintenance, property tax, repairs and vacant months. The same report puts Bengaluru's average price at ₹9,450 per sq ft, so a 1,000 sq ft flat costs about ₹95 lakh before registration and interiors. With ₹15–50 lakh, most people would need a home loan.
 
-**Managed farmland.** At Exora Orchards, the landowner's share in the base case is a **projected** 10–15% a year at full bearing (Year 4 onward), depending on the all-in price per acre. Conservative years are lower, and in a severe year the projection is **no payout at all**. Year 1 pays nothing, and Year 2 is small. Read [how it works](/faq#land) for the profit-sharing structure.
+**Managed farmland.** At Exora Orchards, the landowner's share in the base case is a **projected** 10–15% a year from Year 3, depending on the all-in price per acre. Conservative years are lower, and in a severe year the projection is **no payout at all**. Year 1 pays nothing, and Year 2 brings a smaller first harvest income. Read [how it works](/faq#land) for the profit-sharing structure.
 
 ## The big comparison table
 
 | | FD | Equity mutual fund | Direct shares | Residential property | Managed farmland |
 |---|---|---|---|---|---|
-| **Typical return** | 6.05–6.40% (SBI, 1–10 yrs) | Market-linked; Nifty 50 TRI ~12% since 1995, 6.4% over 5 yrs | Market-linked; depends entirely on your picks | ~3.6–4.6% gross rent (Hyd, Blr) + any price change | Projected 10–15% income at full bearing (base case) + any land value change |
+| **Typical return** | 6.05–6.40% (SBI, 1–10 yrs) | Market-linked; Nifty 50 TRI ~12% since 1995, 6.4% over 5 yrs | Market-linked; depends entirely on your picks | ~3.6–4.6% gross rent (Hyd, Blr) + any price change | Projected 10–15% income from Year 3 (base case) + any land value change |
 | **Income pattern** | Fixed, monthly or at maturity | None unless you redeem | Occasional dividends | Monthly rent | After each harvest season, from Year 2 |
 | **Can income be zero?** | No | Yes (no income by design) | Yes | Yes, if vacant | Yes, in a severe year |
 | **Tax** | Interest taxed at your slab | LTCG 12.5% above ₹1.25 lakh; STCG 20% | Same as equity funds | Rent at slab; LTCG on sale | Farm income exempt, but partial integration applies; land gains depend on location |

@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "Why Exora Orchards",
-  "100% registered land ownership, projected 10–15% farm income, IIM Mumbai alumnus leadership and 15+ years of pomegranate expertise. See why Exora Orchards is built differently, and the risks we manage.",
+  "100% registered land ownership, projected 10–15% farm income from Year 3, IIM Mumbai alumnus leadership and 15+ years of pomegranate expertise. See why Exora Orchards is built differently, and the risks we manage.",
   "/why-exora",
 );
 

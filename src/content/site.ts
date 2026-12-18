@@ -51,7 +51,7 @@ export const site = {
    */
   claims: {
     incomeRange: "10–15%",
-    incomeLabel: "Projected annual farm income",
+    incomeLabel: "Projected annual farm income from Year 3",
     // 1.53 L base-case owner income ÷ all-in price → 15% at ₹10.2 L, 10% at ₹15.3 L
     founderCredential: "IIM-alumnus leadership",
     pomegranateExperienceYears: 15,

@@ -72,7 +72,7 @@ There is no annual maintenance bill sent to owners. Farming costs are recovered 
 
 Whatever is left after costs and the reserve is pooled across the orchard and shared 70% to landowners (in proportion to acreage) and 30% to the operator, starting from Year 2. Pomegranate takes time: first harvest is expected in Year 2 and full bearing from Year 4.
 
-In the base case, the landowner's share works out to a projected 10–15% a year at full bearing. This is a **projection, not a promise**.
+In the base case, the landowner's share works out to a projected 10–15% a year from Year 3. Harvest income starts in Year 2, with a smaller first crop. These are **projections**, and a severe year can pay less or nothing.
 
 In a severe year, the projection shows no payout at all. Pomegranate prices at the mandi swing widely, and disease or water shortage can cut yields sharply. The full process, profit-sharing structure and documents are laid out on [how it works](/faq#returns).
 
