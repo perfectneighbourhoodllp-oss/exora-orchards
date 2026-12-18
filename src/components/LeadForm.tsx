@@ -138,7 +138,7 @@ export function LeadForm({ source = "website", title = "Book a guided site visit
         {status === "sending" ? "Sending…" : cta}
       </button>
       <p id={`${source}-form-note`} className="footnote" style={{ margin: 0 }} aria-live="polite">
-        {status === "error" ? "Something went wrong. Please call or WhatsApp us instead." : "Open to resident Indians only, as required under FEMA."}
+        {status === "error" ? "Something went wrong. Please call or WhatsApp us instead." : null}
       </p>
     </form>
   );
