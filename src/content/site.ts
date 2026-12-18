@@ -111,7 +111,7 @@ export const site = {
     {
       group: "Inside the eco-village",
       items: [
-        { icon: "cottage", title: "Farm stays", body: "Stilt houses, villas and wooden cottages among the trees." },
+        { icon: "cottage", title: "Farm stays", body: "Stilt houses and cottages among the trees." },
         { icon: "cup", title: "Farm café", body: "Farm-fresh food and a place to unwind after a day outdoors." },
         { icon: "biopool", title: "Ponds and greens", body: "Water, shade and open lawns across the estate." },
         { icon: "milk", title: "Farm dairy", body: "Fresh milk from our own dairy. Feed and care for the cows with our team." },
