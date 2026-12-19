@@ -116,8 +116,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 9 · Process */}
-      <section className="section" aria-labelledby="process-title">
+      {/* 9 · Weekend getaway */}
+      <Amenities grid={false} />
+
+      {/* 10 · Process */}
+      <section className="section section--cream" aria-labelledby="process-title">
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">From sapling to shelf</span>
@@ -127,9 +130,6 @@ export default function Home() {
           <Process />
         </div>
       </section>
-
-      {/* 10 · Weekend getaway */}
-      <Amenities tone="cream" grid={false} />
 
       {/* 11 · Team */}
       <section className="section" aria-labelledby="team-title">
