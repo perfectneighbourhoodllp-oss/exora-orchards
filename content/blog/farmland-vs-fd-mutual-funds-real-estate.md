@@ -98,4 +98,4 @@ In the farmland vs real estate investment debate, neither wins outright, and nei
 
 If you want to see what you would actually own, explore the [master plan](/contact), understand the ownership and profit-sharing structure on [how it works](/faq#returns), and visit the orchard before you decide.
 
-*This article is general information, not investment, legal or tax advice. Past returns do not predict future returns, and farmland income figures are projections, not promises.*
+*This article is general information, not investment, legal or tax advice. Past returns do not predict future returns, and farmland income figures are projections and are not guaranteed.*

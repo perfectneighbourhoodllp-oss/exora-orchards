@@ -10,7 +10,7 @@ export default function Disclaimer() {
       <PageHero eyebrow="Legal" title="Disclaimer" crumbs={[{ name: "Disclaimer", href: "/disclaimer" }]} />
       <section className="section">
         <div className="container prose">
-          <h2>Projections, not promises</h2>
+          <h2>Projections, not guarantees</h2>
           <p>All yields, prices, incomes and percentages on this website are planning projections based on published Indian orchard data and our own cost estimates. They are not assured, guaranteed or minimum returns. Actual farm income depends on weather, pests, disease, water availability, market prices and farm management, and in some years there may be no payout.</p>
           <h2>Nature of the arrangement</h2>
           <p>Buyers purchase identified agricultural land directly from the landowning farmer under a registered sale deed, and separately engage {site.company} under a farm management agreement to cultivate it. Exora Orchards is not a collective investment scheme, deposit, chit fund or mutual fund, and is not registered with or backed by SEBI or any government body.</p>

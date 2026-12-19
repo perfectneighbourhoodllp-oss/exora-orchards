@@ -12,6 +12,7 @@ const routes: { path: string; priority: number; freq: MetadataRoute.Sitemap[numb
   { path: "/contact", priority: 0.8, freq: "yearly" },
   { path: "/disclaimer", priority: 0.3, freq: "yearly" },
   { path: "/privacy", priority: 0.3, freq: "yearly" },
+  { path: "/terms", priority: 0.3, freq: "yearly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

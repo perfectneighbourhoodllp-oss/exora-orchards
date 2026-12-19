@@ -61,7 +61,7 @@ export default function About() {
           <div className="grid grid-3 m-list">
             <Reveal className="card"><h3>Your title, always</h3><p>We never own your land. If we could not continue, owners could appoint another operator or farm the land themselves.</p></Reveal>
             <Reveal className="card" delay={80}><h3>Open books</h3><p>Quarterly reports, monthly updates in season and an audited farm account every year, with harvest weights from our own weighbridge.</p></Reveal>
-            <Reveal className="card" delay={160}><h3>Plain language</h3><p>Projections, not promises. We show the conservative and severe years alongside the good ones.</p></Reveal>
+            <Reveal className="card" delay={160}><h3>Plain language</h3><p>Honest projections. We show the conservative and severe years alongside the good ones.</p></Reveal>
           </div>
         </div>
       </section>
