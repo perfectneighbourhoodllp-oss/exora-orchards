@@ -6,36 +6,47 @@ import { createPortal } from "react-dom";
 import { IconArrow, IconClose } from "./Icons";
 import { Reveal } from "./Reveal";
 
-export type GalleryShot = { src: string; alt: string; wide?: boolean; extra?: boolean };
+export type GalleryShot = { src: string; alt: string; wide?: boolean };
 
-/** Masonry gallery: mobile "show all" toggle, and tap any photo to view it full screen. */
+/** Masonry gallery on desktop, swipe carousel on phones; tap any photo to view it full screen. */
 export function GalleryGrid({ shots }: { shots: GalleryShot[] }) {
-  const [open, setOpen] = useState(false);
   const [view, setView] = useState<number | null>(null);
+  const [slide, setSlide] = useState(0);
   const gridRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
   const touchX = useRef<number | null>(null);
 
-  const toggle = () => {
-    if (open) gridRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-    setOpen(!open);
+  // Phone view is a swipe carousel: track which slide is centred for the dots.
+  const onScroll = () => {
+    const el = gridRef.current;
+    if (!el || el.scrollWidth <= el.clientWidth) return;
+    const box = el.getBoundingClientRect();
+    const mid = box.left + box.width / 2;
+    let best = 0;
+    let bestDist = Infinity;
+    Array.from(el.children).forEach((it, i) => {
+      const r = it.getBoundingClientRect();
+      const d = Math.abs(r.left + r.width / 2 - mid);
+      if (d < bestDist) {
+        bestDist = d;
+        best = i;
+      }
+    });
+    setSlide(best);
+  };
+  const goTo = (i: number) => {
+    const el = gridRef.current;
+    const it = el?.children[i];
+    if (!el || !it) return;
+    const box = el.getBoundingClientRect();
+    const r = it.getBoundingClientRect();
+    el.scrollBy({ left: r.left + r.width / 2 - (box.left + box.width / 2), behavior: "smooth" });
   };
 
-  // On mobile the collapsed grid hides the extra shots, so stepping only walks the visible ones.
-  const visible = useCallback(
-    () => shots.map((_, i) => i).filter((i) => open || !shots[i].extra || window.innerWidth > 760),
-    [shots, open],
-  );
   const step = useCallback(
-    (dir: 1 | -1) =>
-      setView((cur) => {
-        if (cur === null) return cur;
-        const list = visible();
-        const at = list.indexOf(cur);
-        return list[(at + dir + list.length) % list.length];
-      }),
-    [visible],
+    (dir: 1 | -1) => setView((cur) => (cur === null ? cur : (cur + dir + shots.length) % shots.length)),
+    [shots.length],
   );
   const close = useCallback(() => {
     setView(null);
@@ -62,9 +73,9 @@ export function GalleryGrid({ shots }: { shots: GalleryShot[] }) {
 
   return (
     <>
-      <div ref={gridRef} className="gallery" data-expanded={open}>
+      <div ref={gridRef} className="gallery" onScroll={onScroll}>
         {shots.map((s, i) => (
-          <Reveal as="figure" key={s.src} className={`gallery__item${s.extra ? " gallery__item--extra" : ""}`} delay={(i % 4) * 60}>
+          <Reveal as="figure" key={s.src} className="gallery__item" delay={(i % 4) * 60}>
             <button
               type="button"
               className="gallery__open"
@@ -74,15 +85,15 @@ export function GalleryGrid({ shots }: { shots: GalleryShot[] }) {
                 setView(i);
               }}
             >
-              <Image src={s.src} alt={s.alt} width={s.wide ? 1280 : 960} height={s.wide ? 960 : 1280} sizes="(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 300px" />
+              <Image src={s.src} alt={s.alt} width={s.wide ? 1280 : 960} height={s.wide ? 960 : 1280} sizes="(max-width: 760px) 80vw, (max-width: 1100px) 33vw, 300px" />
             </button>
           </Reveal>
         ))}
       </div>
-      <div className="gallery__more">
-        <button type="button" className="btn btn--ghost" aria-expanded={open} onClick={toggle}>
-          {open ? "Show fewer photos" : `Show all ${shots.length} photos`}
-        </button>
+      <div className="gallery__dots" aria-hidden="true">
+        {shots.map((s, i) => (
+          <button key={s.src} type="button" tabIndex={-1} className={i === slide ? "is-active" : ""} onClick={() => goTo(i)} />
+        ))}
       </div>
 
       {current ? createPortal(
@@ -113,7 +124,7 @@ export function GalleryGrid({ shots }: { shots: GalleryShot[] }) {
             <IconArrow />
           </button>
           <p className="lightbox__count">
-            {visible().indexOf(view!) + 1} / {visible().length}
+            {view! + 1} / {shots.length}
           </p>
         </div>,
         document.body,
