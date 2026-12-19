@@ -6,8 +6,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 type Slide = { title: string; body: string; img: string; alt: string; tag?: string; pos?: string };
 
 const slides: Slide[] = [
-  { title: "Land in your name", body: "A registered acre with sale deed, passbook and khata in your name. Not units, not a share in a pool.", img: "/images/why/land-documents.jpg", alt: "A couple reading their land documents among young pomegranate saplings", pos: "50% 4%" },
-  { title: "Zero farming effort", body: "Our team plants, protects, harvests and sells. You visit when you like.", img: "/images/exora-farms/planting.jpg", alt: "Our farm team planting saplings beside a drip line", tag: "Our team at Exora Farms" },
+  { title: "Land in your name", body: "A registered acre with sale deed, passbook and khata in your name. Not units, not a share in a pool.", img: "/images/why/land-in-your-name.jpg", alt: "Land documents, a passbook and a key resting on a rock beside a young pomegranate orchard", pos: "50% 62%" },
+  { title: "Zero farming effort", body: "Our team plants, protects, harvests and sells. You visit when you like.", img: "/images/why/zero-effort.jpg", alt: "A drip irrigation line watering a young pomegranate plant in red soil", pos: "45% 60%" },
   { title: "Earn from every harvest", body: "Your share of what the orchard earns, from Year 2. It follows the crop, so it is not a fixed promise.", img: "/images/why/harvest-crates.jpg", alt: "Crates of harvested Bhagwa pomegranates being loaded onto a truck in the orchard", pos: "50% 42%" },
   { title: "Land that can appreciate", body: "On the NH-44 corridor near the Kia industrial cluster, where roads and industry keep growing.", img: "/images/why/nh44-corridor.jpg", alt: "A four-lane highway curving past an industrial park and farmland near Penukonda", pos: "50% 50%" },
   { title: "Tax-efficient farm income*", body: "Qualifying agricultural income is exempt from income tax. Confirm your own position with a tax adviser.", img: "/images/pom/cut-dark.jpg", alt: "Halved Bhagwa pomegranates showing deep red arils" },
