@@ -46,7 +46,7 @@ export const journey = [
 ];
 
 export const process = [
-  { title: "Plantation", body: "Certified disease-free tissue-culture Bhagwa saplings on raised beds at 4.5 m × 3 m." },
+  { title: "Land & plantation", body: "Land developed by Thaliance Farms, then certified disease-free tissue-culture Bhagwa saplings on raised beds at 4.5 m × 3 m." },
   { title: "Cultivation", body: "Drip fertigation, mulching, lined farm ponds and borewells with recharge." },
   { title: "Protection", body: "ICAR-based orchard-health calendar against blight and wilt; fruit bagging against borer and sunburn." },
   { title: "Grading", body: "Fruit sorted and graded by size and quality at the on-farm packhouse." },
