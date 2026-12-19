@@ -56,7 +56,7 @@ export function AssetClasses() {
         <Reveal className="section-head section-head--center">
           <span className="eyebrow">How it compares</span>
           <h2 id="assets-title">Investment <em className="accent">asset classes</em></h2>
-          <p>How Indians usually invest, and where income-earning farmland in your own name fits in.</p>
+          <p>Where income-earning farmland fits among the usual investments.</p>
         </Reveal>
 
         <div className="assets">

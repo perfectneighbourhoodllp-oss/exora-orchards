@@ -44,7 +44,7 @@ export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; gri
             The eco-village <em className="accent">stay</em>
           </h2>
           <p className="lead">
-            A 3-acre farm-life village inside the estate, so your orchard is a place you visit, not just a line in your portfolio.
+            A 3-acre farm-life village inside the estate, for slow weekends.
           </p>
           {site.amenities.map((g) => (
             <div className="amenity-group" key={g.group}>

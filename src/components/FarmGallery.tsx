@@ -27,7 +27,7 @@ export function FarmGallery() {
         <Reveal className="section-head section-head--center">
           <span className="eyebrow">From our microbiologist&apos;s farm</span>
           <h2 id="gallery-title">Real trees, <em className="accent">real harvests</em></h2>
-          <p>Unedited photos from the pomegranate farm of our microbiologist, who leads soil and plant health at Exora Orchards.</p>
+          <p>Unedited photos from our microbiologist&apos;s own pomegranate farm.</p>
         </Reveal>
 
         <GalleryGrid

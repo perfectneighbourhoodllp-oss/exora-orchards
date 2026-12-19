@@ -20,7 +20,7 @@ export function SalesChannels() {
         <Reveal className="section-head section-head--center">
           <span className="eyebrow">Sales channels</span>
           <h2 id="channels-title">Sold where India <em className="accent">shops</em></h2>
-          <p>Premium fresh fruit, delivered through India&apos;s leading quick-commerce and retail platforms.</p>
+          <p>Fresh fruit sold through India&apos;s leading quick-commerce platforms.</p>
         </Reveal>
         <Reveal className="channels">
           <ul className="channels__grid">

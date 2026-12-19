@@ -72,7 +72,7 @@ export default function WhyExora() {
               <li><span>Certified disease-free tissue-culture Bhagwa, the variety exporters ask for by name</span></li>
               <li><span>Wide 4.5 m × 3 m spacing on raised beds to keep blight pressure low</span></li>
               <li><span>One managed crop a year, timed to the dry season and away from the Maharashtra glut</span></li>
-              <li><span>On-farm packhouse, weighbridge, pre-cooling and cold room by Year 2</span></li>
+              <li><span>On-farm packhouse for sorting and grading by Year 2</span></li>
               <li><span>Residue-compliant spray records and APEDA orchard registration for EU export</span></li>
               <li><span>Geo-tagged photos of your plot, monthly updates during flowering and harvest</span></li>
             </ul>

@@ -39,7 +39,7 @@ export function WhyManaged() {
         <div className="section-head section-head--center">
           <span className="eyebrow">Why managed farmland</span>
           <h2 id="why-managed-title">Own the land. <em className="accent">Skip the farming.</em></h2>
-          <p>Eight reasons buyers from Bengaluru choose a professionally managed orchard over buying and farming land on their own.</p>
+          <p>Why Bengaluru buyers choose a managed orchard over farming alone.</p>
         </div>
       </div>
 

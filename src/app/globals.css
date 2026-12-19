@@ -2306,6 +2306,8 @@ input[type="range"] {
   .section-head p,
   .lead {
     font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--ink-500);
   }
   .logo svg {
     width: 34px;
@@ -4584,13 +4586,13 @@ table.data--prose thead th {
 }
 
 /* ---------- Mobile type scale ---------- */
-/* Phones get a tighter scale: 15px body, 28px section headings, 36px hero */
+/* Phones get a tighter scale: 14px body, 28px section headings, 36px hero */
 @media (max-width: 760px) {
   :root {
     --fs-xs: 0.75rem;
-    --fs-sm: 0.875rem;
-    --fs-base: 0.9375rem;
-    --fs-lg: 1rem;
+    --fs-sm: 0.8125rem;
+    --fs-base: 0.875rem;
+    --fs-lg: 0.9375rem;
     --fs-xl: 1.25rem;
     --fs-2xl: 1.5rem;
     --fs-3xl: 1.75rem;

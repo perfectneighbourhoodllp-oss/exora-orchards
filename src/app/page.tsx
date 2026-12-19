@@ -102,7 +102,7 @@ export default function Home() {
           <Reveal>
             <span className="eyebrow">Location</span>
             <h2 id="loc-title">Penukonda: <em className="accent">a weekend drive</em> from Bengaluru</h2>
-            <p className="lead">Near the Kia industrial cluster on NH-44, in the semi-arid belt that already grows India's pomegranates.</p>
+            <p className="lead">Near the Kia cluster on NH-44, in India's pomegranate belt.</p>
             <ul className="dist-list">
               {distances.slice(0, 5).map((d) => (
                 <li key={d.place}><span>{d.place}</span><strong>{d.value}</strong></li>
@@ -122,7 +122,7 @@ export default function Home() {
           <Reveal className="section-head">
             <span className="eyebrow">From sapling to shelf</span>
             <h2 id="process-title">One team runs every step, across all 100 acres</h2>
-            <p>A single variety, one spray calendar and one packhouse, so every acre is farmed to the same standard and sold as one supply chain.</p>
+            <p>One variety, one spray calendar, one packhouse, for every acre.</p>
           </Reveal>
           <Process />
         </div>
@@ -137,7 +137,7 @@ export default function Home() {
           <Reveal className="section-head">
             <span className="eyebrow">Who we are</span>
             <h2 id="team-title">A team that has done this before</h2>
-            <p>Exora Orchards is the second managed-farmland venture from {site.company}, after the {site.sisterProject.name} date-palm project.</p>
+            <p>The team that built {site.sisterProject.name}, now running Exora Orchards.</p>
           </Reveal>
           <Team showLink />
         </div>
@@ -168,7 +168,7 @@ export default function Home() {
             <span className="eyebrow">Site visits every weekend</span>
             <h2 id="visit-title">See the land before you decide</h2>
             <p className="lead" style={{ color: "rgba(248,241,230,.85)" }}>
-              We'll drive you from Bengaluru to Penukonda, walk the plots, show you the water tests and go through the sale deed and farm management agreement line by line.
+              We drive you from Bengaluru, walk the plots and explain every document.
             </p>
             <ul className="check-list">
               {climate.slice(0, 3).map((c) => (<li key={c}><span>{c}</span></li>))}
@@ -187,7 +187,7 @@ export default function Home() {
             <Reveal className="section-head">
               <span className="eyebrow">The orchard journal</span>
               <h2 id="journal-title">Read before you invest</h2>
-              <p>Guides on land law, tax, pomegranate economics and how to judge any managed-farmland offer.</p>
+              <p>Guides on land law, tax and judging any managed-farmland offer.</p>
             </Reveal>
             <div className="grid post-grid m-carousel">
               {getAllPosts().slice(0, 3).map((p) => (<PostCard key={p.slug} post={p} />))}

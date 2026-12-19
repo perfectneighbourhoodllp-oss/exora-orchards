@@ -49,7 +49,7 @@ export const process = [
   { title: "Plantation", body: "Certified disease-free tissue-culture Bhagwa saplings on raised beds at 4.5 m × 3 m." },
   { title: "Cultivation", body: "Drip fertigation, mulching, lined farm ponds and borewells with recharge." },
   { title: "Protection", body: "ICAR-based orchard-health calendar against blight and wilt; fruit bagging against borer and sunburn." },
-  { title: "Grading", body: "On-farm packhouse with sorting line, weighbridge, pre-cooling and cold room." },
+  { title: "Grading", body: "Fruit sorted and graded by size and quality at the on-farm packhouse." },
   { title: "Sales", body: "Exporters, modern retail, quick commerce, city fruit markets and processors." },
 ];
 
@@ -95,7 +95,7 @@ export const risks = [
   {
     risk: "Price swings",
     means: "Mandi prices can halve in a glut.",
-    manage: "Grade-wise selling, forward buyer tie-ups, harvest timed away from the Maharashtra peak, cold storage.",
+    manage: "Grade-wise selling, forward buyer tie-ups, harvest timed away from the Maharashtra peak.",
   },
   {
     risk: "Heat & untimely rain",

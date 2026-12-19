@@ -71,7 +71,7 @@ export const commons = [
   { key: "pond1", label: "Farm pond", x: 40, y: 625, w: 100, h: 80, kind: "pond" },
   { key: "stay", label: "Stay cluster", x: 150, y: 625, w: 180, h: 80, kind: "stay" },
   { key: "learn", label: "Kids' learning centre", x: 340, y: 625, w: 136, h: 80, kind: "learn" },
-  { key: "pack", label: "Packhouse & cold room", x: 524, y: 625, w: 156, h: 80, kind: "building" },
+  { key: "pack", label: "Packhouse", x: 524, y: 625, w: 156, h: 80, kind: "building" },
   { key: "nursery", label: "Nursery", x: 690, y: 625, w: 100, h: 80, kind: "nursery" },
   { key: "staff", label: "Staff & input store", x: 800, y: 625, w: 92, h: 80, kind: "building" },
   { key: "pond2", label: "Farm pond", x: 900, y: 625, w: 72, h: 80, kind: "pond" },

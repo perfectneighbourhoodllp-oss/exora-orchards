@@ -28,7 +28,7 @@ export function TrackRecord() {
           <span className="eyebrow">Our track record</span>
           <h2 id="track-title">Delivered before: <em className="accent">Exora Farms</em></h2>
           <p className="lead">
-            Exora Orchards is our second managed-farmland project. The first, Exora Farms, is a date-palm farm at Palasamudram, Andhra Pradesh, planted and managed by our own team.
+            Our first project, Exora Farms, is a date-palm farm we planted and run.
           </p>
           <dl className="track__stats">
             {stats.map((s) => (

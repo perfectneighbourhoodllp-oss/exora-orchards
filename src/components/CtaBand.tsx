@@ -13,7 +13,7 @@ export function CtaBand({ title, text }: { title?: React.ReactNode; text?: strin
           </div>
           <span className="eyebrow">Limited to 100 acres</span>
           <h2>{title ?? <>An orchard in your name. <em>A harvest every year.</em></>}</h2>
-          <p>{text ?? "Spend a Saturday at Penukonda. Walk the land, check the water, meet our microbiologist and farm team and read the documents before you decide."}</p>
+          <p>{text ?? "Spend a Saturday at Penukonda and walk the land."}</p>
           <div className="btn-row">
             <Link href="/contact" className="btn btn--gold">Book a site visit <IconArrow /></Link>
             <a href={waHref()} className="btn btn--ghost-light" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> WhatsApp us</a>
