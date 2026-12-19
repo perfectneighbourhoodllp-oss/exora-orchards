@@ -28,7 +28,7 @@ const icons: Record<string, React.ReactNode> = {
   tent: svg(<><path d="M12 3L2 21h20z" /><path d="M12 3v18" /><path d="M9 21l3-6 3 6" /></>),
 };
 
-/** The 2-acre eco-village inside the estate, optionally followed by the full amenity grid. */
+/** The 3-acre eco-village inside the estate, optionally followed by the full amenity grid. */
 export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; grid?: boolean }) {
   return (
     <section className={`section${tone ? ` section--${tone}` : ""}`} id="amenities" aria-labelledby="amenities-title">
@@ -44,7 +44,7 @@ export function Amenities({ tone = "", grid = true }: { tone?: "" | "cream"; gri
             The eco-village <em className="accent">stay</em>
           </h2>
           <p className="lead">
-            A 2-acre farm-life village inside the estate, so your orchard is a place you visit, not just a line in your portfolio.
+            A 3-acre farm-life village inside the estate, so your orchard is a place you visit, not just a line in your portfolio.
           </p>
           {site.amenities.map((g) => (
             <div className="amenity-group" key={g.group}>
