@@ -1813,7 +1813,8 @@ input[type="range"] {
   bottom: 0;
   z-index: 90;
   display: grid;
-  grid-template-columns: 1fr 1fr 1.4fr;
+  /* WhatsApp is the longest label, so it gets the wider middle column */
+  grid-template-columns: 0.8fr 1.2fr 1.25fr;
   gap: 0.5rem;
   padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom));
   background: rgba(245, 241, 230, 0.96);
@@ -1832,6 +1833,8 @@ input[type="range"] {
   justify-content: center;
   gap: 0.4rem;
   min-height: 48px;
+  padding-inline: 0.75rem;
+  white-space: nowrap;
   border-radius: 999px;
   font-weight: 700;
   font-size: 0.875rem;
@@ -1846,6 +1849,7 @@ input[type="range"] {
 .action-bar svg {
   width: 18px;
   height: 18px;
+  flex-shrink: 0;
 }
 @media (min-width: 1320px) {
   .action-bar {
@@ -4901,5 +4905,86 @@ table.data--prose thead th {
   .channels__item--sm img {
     max-width: 96px;
     height: 38px;
+  }
+}
+
+/* ---------- Mobile hero (option C) ---------- */
+/* Phones: one eyebrow line, headline, short lead, two buttons and three short facts on the
+   first screen; the tax note is dropped and the form starts below the fold. */
+.hero__stat-short,
+.hero__tax-short {
+  display: none;
+}
+@media (max-width: 760px) {
+  .hero::after {
+    background: linear-gradient(180deg, rgba(10, 20, 14, 0.45) 0%, rgba(10, 20, 14, 0.5) 50%, rgba(10, 20, 14, 0.72) 100%);
+  }
+  .hero .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.26em;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+    margin: 0.9rem 0;
+  }
+  .hero__lead {
+    font-size: 0.92rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 1.5rem;
+  }
+  /* Copy sits low on the first screen, leaving the stats as its last line */
+  .hero__copy {
+    min-height: calc(100svh - var(--header-h) - 2.5rem - 15.75rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .hero .btn-row .btn {
+    padding: 0.85rem 1rem;
+    font-size: 0.88rem;
+  }
+  .hero__stat--desk,
+  .hero__stats .hero__stat-long {
+    display: none;
+  }
+  .hero__tax-note {
+    margin-top: 0.9rem;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.65);
+  }
+  .hero__tax-short {
+    display: inline;
+  }
+  /* 2 × 2: Acres | Lifetime / Year 2 | Tax-free */
+  .hero__stats {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 1.75rem;
+  }
+  .hero__stats .hero__stat,
+  .hero__stats .hero__stat + .hero__stat {
+    padding: 0.9rem 0;
+    border-left: 0;
+  }
+  .hero__stats .hero__stat:nth-child(even) {
+    padding-left: 1.25rem;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .hero__stats .hero__stat:nth-child(n + 3) {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .hero__stat strong {
+    font-size: 1.5rem;
+  }
+  .hero__stats .hero__stat-short {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .hero-form {
+    margin-top: 3.5rem;
   }
 }

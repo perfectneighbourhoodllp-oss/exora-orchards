@@ -44,13 +44,13 @@ export default function Home() {
         <div className="container hero__inner">
           <div className="hero__grid">
           <div className="hero__copy">
-          <span className="eyebrow"><span><span className="m-hide">Managed </span>pomegranate farmland<span className="hero__eyebrow-sep"> · </span><span className="hero__eyebrow-place">Penukonda, AP</span></span></span>
+          <span className="eyebrow"><span><span className="m-hide">Managed pomegranate farmland</span><span className="hero__eyebrow-sep"> · </span><span className="hero__eyebrow-place">Penukonda, AP</span></span></span>
           <h1 id="hero-title">
             <span className="nowrap">Own it. Grow it.</span>{" "}<br />
             <em>Live it.</em>
           </h1>
           <p className="hero__lead">
-            Registered farmland in your name on NH-44, 120&nbsp;km from Bengaluru Airport.<span className="m-hide"> A Bhagwa pomegranate orchard planted, protected and sold for you, and an eco-village to escape to whenever you visit.</span>
+            Registered farmland in your name on <span className="nowrap">NH-44</span>, 120&nbsp;km from Bengaluru Airport.<span className="m-hide"> A Bhagwa pomegranate orchard planted, protected and sold for you, and an eco-village to escape to whenever you visit.</span>
           </p>
           <div className="btn-row">
             <a href="#hero-form" className="btn btn--gold hero__mobile-cta">Book a site visit <IconArrow /></a>
@@ -60,12 +60,12 @@ export default function Home() {
           <HeroForm />
           </div>
           <div className="hero__stats">
-            <div className="hero__stat"><strong>{site.farm.acres}</strong><span>acres, one contiguous orchard</span></div>
-            <div className="hero__stat"><strong>Lifetime</strong><span>eco-village access for your family</span></div>
-            <div className="hero__stat"><strong>Year {site.farm.firstHarvestYear}</strong><span>first harvest, every year after</span></div>
-            <div className="hero__stat"><strong>Tax-free*</strong><span>qualifying agricultural income</span></div>
+            <div className="hero__stat"><strong>{site.farm.acres}</strong><span className="hero__stat-long">acres, one contiguous orchard</span><span className="hero__stat-short">Acres</span></div>
+            <div className="hero__stat"><strong>Lifetime</strong><span className="hero__stat-long">eco-village access for your family</span><span className="hero__stat-short">Eco-village access</span></div>
+            <div className="hero__stat"><strong>Year {site.farm.firstHarvestYear}</strong><span className="hero__stat-long">first harvest, every year after</span><span className="hero__stat-short">First harvest</span></div>
+            <div className="hero__stat hero__stat--tax"><strong>Tax-free*</strong><span className="hero__stat-long">qualifying agricultural income</span><span className="hero__stat-short">Agri income</span></div>
           </div>
-          <p className="hero__tax-note">* Qualifying agricultural income is exempt from income tax. It may affect the tax rate on your other income. <Link href="/faq#returns">Understand the tax treatment</Link>.</p>
+          <p className="hero__tax-note">* <span className="m-hide">Qualifying agricultural income is exempt from income tax. It may affect the tax rate on your other income. </span><span className="hero__tax-short">On qualifying agricultural income; it may affect the rate on other income. </span><Link href="/faq#returns">Tax details</Link>.</p>
         </div>
       </section>
 
