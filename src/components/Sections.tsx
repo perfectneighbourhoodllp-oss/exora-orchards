@@ -122,45 +122,37 @@ export function RiskList() {
 
 export function Team({ showLink = false }: { showLink?: boolean }) {
   const mb = site.microbiologist;
+  const byName = (n: string) => site.team.find((p) => p.name === n)!;
+  type Person = { name: string; photo: string; role: string; bio: string; links: readonly { label: string; href: string }[] };
+  // Display order: Arun, Jelan, Sridhar, Sunil
+  const people: Person[] = [
+    byName("Arun Chaturvedi"),
+    { name: mb.name, photo: mb.photo, role: mb.title, bio: mb.bio, links: mb.links },
+    byName("Sridhar"),
+    byName("Sunil Pandey"),
+  ];
   return (
     <>
-      <div className="grid grid-3 m-list">
-        {site.team.map((p: Omit<(typeof site.team)[number], "photo"> & { photo?: string }, i) => (
+      <div className="grid grid-4 m-list">
+        {people.map((p, i) => (
           <Reveal className="card person" key={p.name} delay={i * 80}>
-            {p.photo ? (
-              <div className="person__avatar person__avatar--photo">
-                <Image src={p.photo} alt={`Portrait of ${p.name}`} fill sizes="96px" />
-              </div>
-            ) : (
-              <div className="person__avatar" aria-hidden="true">{p.initials}</div>
-            )}
+            <div className="person__avatar person__avatar--photo">
+              <Image src={p.photo} alt={`Portrait of ${p.name}`} fill sizes="96px" />
+            </div>
             <h3>{p.name}</h3>
             <span className="person__role">{p.role}</span>
             <p>{p.bio}</p>
-            <ul className="person__links">
-              {p.links.map((l) => (
-                <li key={l.href}>
-                  <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-link">{l.label}</a>
-                </li>
-              ))}
-            </ul>
+            {p.links.length ? (
+              <ul className="person__links">
+                {p.links.map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-link">{l.label}</a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </Reveal>
         ))}
-        <Reveal className="card person" delay={240}>
-          <div className="person__avatar person__avatar--photo">
-            <Image src={mb.photo} alt={`Portrait of ${mb.name}`} fill sizes="96px" />
-          </div>
-          <h3>{mb.name}</h3>
-          <span className="person__role">{mb.title}</span>
-          <p>{mb.bio}</p>
-          <ul className="person__links">
-            {mb.links.map((l) => (
-              <li key={l.href}>
-                <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-link">{l.label}</a>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
       </div>
       {showLink ? (
         <p className="mt-2">

@@ -86,6 +86,14 @@ export const site = {
       bio: "IIM Mumbai alumnus and CEO of SoftPro India. 15+ years in business development. Owns commercial strategy and buyer tie-ups.",
       links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/chaturvediarun/" }],
     },
+    {
+      initials: "S",
+      photo: "/images/team/sridhar.jpg",
+      name: "Sridhar",
+      role: "Farming Operations",
+      bio: "10+ years in land development and pomegranate farming. Runs day-to-day work on the orchard.",
+      links: [] as readonly { label: string; href: string }[],
+    },
   ],
 
   /** Shared owner amenities. TODO: confirm phasing, usage terms and land-use conversion for the amenity parcel. */

@@ -10,7 +10,6 @@ const orchard = [
   { k: "Harvest seasons", v: "Three a year" },
   { k: "Trees", v: "~300 an acre" },
   { k: "First harvest", v: `Year ${site.farm.firstHarvestYear}` },
-  { k: "Land development", v: "Thaliance Farms" },
 ];
 const support = [
   "Land development and farm infrastructure",
