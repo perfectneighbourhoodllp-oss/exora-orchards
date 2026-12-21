@@ -21,15 +21,17 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
   const url = `/blog/${post.slug}`;
+  const seoTitle = post.seoTitle ?? post.title;
   return {
-    title: post.title,
+    // Absolute: blog titles are long enough without the "| Exora Orchards" suffix.
+    title: { absolute: seoTitle },
     description: post.description,
     keywords: post.keywords,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
       url,
-      title: post.title,
+      title: seoTitle,
       description: post.description,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
@@ -37,7 +39,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       tags: post.keywords,
       images: [{ url: post.cover, alt: post.coverAlt }],
     },
-    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [post.cover] },
+    twitter: { card: "summary_large_image", title: seoTitle, description: post.description, images: [post.cover] },
   };
 }
 

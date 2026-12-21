@@ -1,5 +1,6 @@
 ---
 title: "Bhagwa Pomegranate: Why India's Export Orchards Grow This Variety"
+seoTitle: "Bhagwa Pomegranate: Why Export Orchards Grow It"
 description: "What makes Bhagwa pomegranate India's main export variety: traits, how it compares with Ganesh, Arakta and Solapur Lal, and what export grade really takes."
 date: "2026-10-02"
 category: "Pomegranate"

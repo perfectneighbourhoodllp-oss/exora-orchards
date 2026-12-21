@@ -1,5 +1,6 @@
 ---
 title: "Farmland vs Real Estate Investment: FD, Funds and Shares Compared"
+seoTitle: "Farmland vs FD, Mutual Funds & Real Estate Investment"
 description: "Farmland vs real estate investment, FDs, mutual funds and shares: an honest look at returns, tax, liquidity and risk, and where managed farmland fits."
 date: "2026-10-02"
 category: "Investing"

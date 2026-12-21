@@ -44,11 +44,12 @@ export default function Home() {
         <div className="container hero__inner">
           <div className="hero__grid">
           <div className="hero__copy">
-          <span className="eyebrow"><span><span className="m-hide">Managed pomegranate farmland</span><span className="hero__eyebrow-sep"> · </span><span className="hero__eyebrow-place">Penukonda, AP</span></span></span>
-          <h1 id="hero-title">
+          <h1 id="hero-title" className="eyebrow hero__h1"><span><span className="m-hide">Managed pomegranate farmland near Bengaluru</span><span className="m-only">Pomegranate farmland</span><span className="hero__eyebrow-sep"> · </span><span className="hero__eyebrow-place"><span className="m-hide">Penukonda, AP</span><span className="m-only">Penukonda</span></span></span></h1>
+          {/* Visual headline; the SEO H1 is the eyebrow line above it. */}
+          <p className="hero__title">
             <span className="nowrap">Own it. Grow it.</span>{" "}<br />
             <em>Live it.</em>
-          </h1>
+          </p>
           <p className="hero__lead">
             Registered farmland in your name on <span className="nowrap">NH-44</span>, 120&nbsp;km from Bengaluru Airport.<span className="m-hide"> A Bhagwa pomegranate orchard planted, protected and sold for you, and an eco-village to escape to whenever you visit.</span>
           </p>

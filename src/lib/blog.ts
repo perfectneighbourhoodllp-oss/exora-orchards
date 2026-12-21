@@ -9,6 +9,8 @@ const DIR = path.join(process.cwd(), "content/blog");
 export type PostMeta = {
   slug: string;
   title: string;
+  /** Shorter title for search results (Google cuts titles at ~60 characters). Falls back to title. */
+  seoTitle?: string;
   description: string;
   date: string;
   updated?: string;
@@ -58,6 +60,7 @@ function read(file: string): Post {
   return {
     slug: file.replace(/\.md$/, ""),
     title: String(data.title),
+    seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
     description: String(data.description),
     date: String(data.date),
     updated: data.updated ? String(data.updated) : undefined,

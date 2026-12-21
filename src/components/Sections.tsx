@@ -27,7 +27,7 @@ export function UspBand() {
       icon: <IconGrad />,
       value: "IIM",
       title: "Alumnus-led leadership",
-      body: "Led by an IIM Mumbai alumnus, from the team behind Exora Farms, 100% sold out.",
+      body: "Led by an IIM Ahmedabad alumnus, from the team behind Exora Farms, 100% sold out.",
     },
     {
       icon: <IconLeaf />,

@@ -4,7 +4,6 @@ import { LeadForm } from "./LeadForm";
 export function HeroForm() {
   return (
     <div className="hero-form" id="hero-form">
-      <span className="hero-form__badge">Free weekend site visits</span>
       <LeadForm source="hero" compact title="Get the price sheet & book a visit" cta="Get a call back" />
     </div>
   );

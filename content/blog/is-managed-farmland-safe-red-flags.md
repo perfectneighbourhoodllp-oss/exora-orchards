@@ -1,5 +1,6 @@
 ---
 title: "Is Managed Farmland Safe? Red Flags to Check Before You Invest"
+seoTitle: "Is Managed Farmland Safe? Red Flags to Check"
 description: "Is managed farmland safe? It depends on the structure. Learn the red flags, what SEBI's collective investment scheme rules mean, and the questions to ask."
 date: "2026-10-02"
 category: "Investing"
