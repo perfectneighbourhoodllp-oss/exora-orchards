@@ -66,7 +66,7 @@ const orgLd = {
       name: site.name,
       legalName: site.company,
       url: site.url,
-      logo: `${site.url}/icon.svg`,
+      logo: `${site.url}/icon-512.png`,
       description: site.description,
       telephone: site.contact.phone,
       email: site.contact.email,

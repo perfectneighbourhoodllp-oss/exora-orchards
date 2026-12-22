@@ -5079,3 +5079,24 @@ table.data--prose thead th {
     padding-top: 1rem;
   }
 }
+
+/* New wordmark logo (image). Light artwork on dark backgrounds; colour artwork on the solid cream header. */
+.logo__img {
+  display: block;
+  height: 46px;
+  width: auto;
+}
+.logo__img--color {
+  display: none;
+}
+.site-header[data-solid="true"] .logo__img--light {
+  display: none;
+}
+.site-header[data-solid="true"] .logo__img--color {
+  display: block;
+}
+@media (max-width: 760px) {
+  .logo__img {
+    height: 38px;
+  }
+}

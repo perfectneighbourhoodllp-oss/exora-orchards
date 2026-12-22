@@ -9,14 +9,19 @@ export const contentType = "image/png";
 export default async function OgImage() {
   const photo = await readFile(join(process.cwd(), "public/images/aerial-1.jpg"));
   const src = `data:image/jpeg;base64,${photo.toString("base64")}`;
+  const logo = await readFile(join(process.cwd(), "public/images/logo-exora-orchards-light.png"));
+  const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", fontFamily: "serif" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt="" width={1200} height={630} style={{ position: "absolute", inset: 0, objectFit: "cover" }} />
-        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(100deg, rgba(16,34,24,.96) 0%, rgba(21,42,31,.85) 50%, rgba(21,42,31,.25) 100%)" }} />
+        <img src={src} alt="" width={1200} height={630} style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, objectFit: "cover" }} />
+        <div style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, display: "flex", backgroundImage: "linear-gradient(100deg, rgba(16,34,24,.96) 0%, rgba(21,42,31,.85) 50%, rgba(21,42,31,.25) 100%)" }} />
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, position: "relative", width: "100%" }}>
-          <div style={{ display: "flex", fontSize: 30, letterSpacing: 6, color: "#C9D6B8" }}>EXORA ORCHARDS</div>
+          <div style={{ display: "flex" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={logoSrc} alt="" width={356} height={80} />
+          </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 72, color: "#fff", lineHeight: 1.05 }}>Own it. Grow it.</div>
             <div style={{ fontSize: 72, color: "#C9D6B8", fontStyle: "italic", lineHeight: 1.1 }}>Live it.</div>
