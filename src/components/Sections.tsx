@@ -124,16 +124,15 @@ export function Team({ showLink = false }: { showLink?: boolean }) {
   const mb = site.microbiologist;
   const byName = (n: string) => site.team.find((p) => p.name === n)!;
   type Person = { name: string; photo: string; role: string; bio: string; links: readonly { label: string; href: string }[] };
-  // Display order: Arun, Jelan, Sridhar, Sunil
+  // Display order: Arun, Jelan, Sunil
   const people: Person[] = [
     byName("Arun Chaturvedi"),
     { name: mb.name, photo: mb.photo, role: mb.title, bio: mb.bio, links: mb.links },
-    byName("Sridhar"),
     byName("Sunil Pandey"),
   ];
   return (
     <>
-      <div className="grid grid-4 m-list">
+      <div className="grid grid-3 m-list">
         {people.map((p, i) => (
           <Reveal className="card person" key={p.name} delay={i * 80}>
             <div className="person__avatar person__avatar--photo">

@@ -42,6 +42,7 @@ export function Footer() {
               <p>
                 <a href={telHref}>{site.contact.phoneDisplay}</a><br />
                 <a href={waHref()} target="_blank" rel="noopener noreferrer">WhatsApp</a> · <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+                {site.social.instagram ? <><br /><a href={site.social.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></> : null}
               </p>
               <p>{site.contact.hours}</p>
             </address>
