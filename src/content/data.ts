@@ -1,4 +1,4 @@
-/** Planning figures from the Exora Orchards business plan (Sept 2026). */
+/** Planning figures from the Aurchards business plan (Sept 2026). */
 
 export type ScenarioKey = "conservative" | "base" | "upside";
 
@@ -166,12 +166,12 @@ export const marketSources = [
   { label: "Agriculture Post: Apr 2024–Jan 2025 exports USD 59.76 M, +21%", url: "https://agriculturepost.com/allied-sectors/horticulture/pomegranate-export-apeda-facilitates-indias-first-commercial-trial-shipment-to-the-us-via-sea/" },
 ];
 
-/* ---------- How Exora compares with other options (indicative, Sept 2026) ---------- */
+/* ---------- How Aurchards compares with other options (indicative, Sept 2026) ---------- */
 
 export type OptionKey = "exora" | "fd" | "market" | "property";
 
 export const compareOptions: { key: OptionKey; label: string; sub: string }[] = [
-  { key: "exora", label: "Exora Orchards", sub: "Managed farmland" },
+  { key: "exora", label: "Aurchards", sub: "Managed farmland" },
   { key: "fd", label: "Fixed deposit", sub: "Bank FD" },
   { key: "market", label: "Shares & mutual funds", sub: "Stock market" },
   { key: "property", label: "Property", sub: "Apartment or plot" },

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const url = `/blog/${post.slug}`;
   const seoTitle = post.seoTitle ?? post.title;
   return {
-    // Absolute: blog titles are long enough without the "| Exora Orchards" suffix.
+    // Absolute: blog titles are long enough without the "| Aurchards" suffix.
     title: { absolute: seoTitle },
     description: post.description,
     keywords: post.keywords,

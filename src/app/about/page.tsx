@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "About Us",
-  "Exora Orchards is the second managed-farmland venture from Perfect Neighbourhood LLP, the team behind Exora Farms. Meet our leadership and microbiologist.",
+  "Aurchards is the second managed-farmland venture from Perfect Neighbourhood LLP, the team behind Exora Farms. Meet our leadership and microbiologist.",
   "/about",
 );
 
@@ -17,7 +17,7 @@ export default function About() {
       <PageHero
         eyebrow="About us"
         title={<>A team that has <em>done this before</em></>}
-        lead={`Exora Orchards is the second managed-farmland venture from ${site.company}, after ${site.sisterProject.name}.`}
+        lead={`Aurchards is the second managed-farmland venture from ${site.company}, after ${site.sisterProject.name}.`}
         crumbs={[{ name: "About", href: "/about" }]}
         image="/images/pom/harvest-table.jpg"
       />
@@ -36,13 +36,37 @@ export default function About() {
               We started {site.sisterProject.name}, a {site.sisterProject.detail}, to prove there was a better way: land registered in the buyer's name, one professionally run farm, and income that comes from what the orchard actually grows.
             </p>
             <p>
-              Exora Orchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
+              Aurchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
             </p>
           </Reveal>
         </div>
       </section>
 
-      <section className="section section--cream" aria-labelledby="team-title">
+      <section className="section section--cream" aria-labelledby="name-title">
+        <div className="container split" style={{ alignItems: "center" }}>
+          <Reveal className="name-tile-wrap">
+            <div className="name-tile" aria-hidden="true">
+              <span className="name-tile__num">79</span>
+              <span className="name-tile__sym">Au</span>
+              <span className="name-tile__label">Gold</span>
+            </div>
+          </Reveal>
+          <Reveal>
+            <span className="eyebrow">The name</span>
+            <h2 id="name-title">Aura + Orchards = <em className="accent">Aurchards</em></h2>
+            <p className="lead">
+              <strong>Au</strong> is the chemical symbol for gold. Land has always been the gold Indian families hold on to: something real,
+              in your own name, to pass on.
+            </p>
+            <p>
+              <strong>Aura</strong> is the feeling of the place: rows of pomegranate trees, quiet weekends in the eco-village, and the calm of
+              knowing your acre is being looked after. Put together, that is Aurchards.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="team-title">
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">Leadership</span>
@@ -52,7 +76,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="values-title">
+      <section className="section section--cream" aria-labelledby="values-title">
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">What we stand for</span>

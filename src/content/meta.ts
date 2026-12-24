@@ -5,7 +5,7 @@ export function pageMeta(title: string, description: string, path: string, image
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title: `${title} | Exora Orchards`, description, url: path, images: [image] },
-    twitter: { title: `${title} | Exora Orchards`, description },
+    openGraph: { title: `${title} | Aurchards`, description, url: path, images: [image] },
+    twitter: { title: `${title} | Aurchards`, description },
   };
 }

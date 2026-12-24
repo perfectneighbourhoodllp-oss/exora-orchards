@@ -1,7 +1,7 @@
 import { compareNotes, compareOptions, compareRows, compareSources } from "@/content/data";
 import { Reveal } from "./Reveal";
 
-/** Exora vs FD, mutual funds, shares and property. Table on desktop, swipeable cards on phones. */
+/** Aurchards vs FD, mutual funds, shares and property. Table on desktop, swipeable cards on phones. */
 export function Comparison({ id = "compare", showSources = false, tone = "cream" }: { id?: string; showSources?: boolean; tone?: "" | "cream" }) {
   return (
     <section className={`section${tone ? ` section--${tone}` : ""}`} id={id} aria-labelledby={`${id}-title`}>
@@ -9,7 +9,7 @@ export function Comparison({ id = "compare", showSources = false, tone = "cream"
         <Reveal className="section-head">
           <span className="eyebrow">How it compares</span>
           <h2 id={`${id}-title`}>
-            Exora next to the <em className="accent">usual options</em>
+            Aurchards next to the <em className="accent">usual options</em>
           </h2>
           <p>
             What you own, how it earns, how it grows and what you get to enjoy, side by side.
@@ -18,7 +18,7 @@ export function Comparison({ id = "compare", showSources = false, tone = "cream"
 
         <Reveal className="table-wrap compare-table">
           <table className="data data--compare">
-            <caption className="sr-only">Exora Orchards compared with fixed deposits, equity mutual funds, direct shares and residential property</caption>
+            <caption className="sr-only">Aurchards compared with fixed deposits, equity mutual funds, direct shares and residential property</caption>
             <thead>
               <tr>
                 <th scope="col">Compare</th>

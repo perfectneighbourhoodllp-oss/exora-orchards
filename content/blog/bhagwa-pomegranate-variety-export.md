@@ -109,7 +109,7 @@ Importing countries set maximum residue limits (MRLs) for pesticides. Under [APE
 | Residue sampling and lab test | Authorised lab, via AnarNet | Before harvest |
 | Grading, packing, cold chain | Exporter / packhouse | After harvest |
 
-Even well-run orchards will not send every fruit abroad. A realistic plan expects a mix of export, premium domestic and lower grades. Exora's income projections, for example, assume only 35% A-grade fruit and a blended price of about ₹70/kg, not export prices across the board. Those figures are projections, and a severe year may pay nothing.
+Even well-run orchards will not send every fruit abroad. A realistic plan expects a mix of export, premium domestic and lower grades. Aurchards' income projections, for example, assume only 35% A-grade fruit and a blended price of about ₹70/kg, not export prices across the board. Those figures are projections, and a severe year may pay nothing.
 
 ## Conclusion
 

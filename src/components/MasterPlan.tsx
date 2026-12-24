@@ -174,7 +174,7 @@ export function MasterPlan() {
                   <button type="button" className="btn btn--block" onClick={() => openEnquiry({ plot: selected.id })}>
                     Enquire about {selected.id}
                   </button>
-                  <a className="btn btn--ghost btn--block" href={waHref(`Hi, I'm interested in plot ${selected.id} (${sizeLabel(selected.acres)}) at Exora Orchards.`)} target="_blank" rel="noopener noreferrer">
+                  <a className="btn btn--ghost btn--block" href={waHref(`Hi, I'm interested in plot ${selected.id} (${sizeLabel(selected.acres)}) at Aurchards.`)} target="_blank" rel="noopener noreferrer">
                     <IconWhatsApp /> Ask on WhatsApp
                   </a>
                 </div>

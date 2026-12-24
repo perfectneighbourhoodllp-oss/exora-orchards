@@ -7,10 +7,22 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   async redirects() {
     return [
+      // Rebrand: Exora Orchards -> Aurchards. Any request to the old domain goes permanently to the same
+      // path on www.aurchards.com. The Google verification file is excluded so the old Search Console
+      // property stays verified for the "Change of address" tool.
+      {
+        source: "/:path((?!google6468c647434ad3b6\\.html$).*)",
+        has: [{ type: "host", value: "(www\\.)?exoraorchards\\.com" }],
+        destination: "https://www.aurchards.com/:path",
+        permanent: true,
+      },
       { source: "/returns", destination: "/", permanent: true },
       { source: "/blog/pomegranate-farming-profit-per-acre", destination: "/blog", permanent: true },
       // Pages hidden for now: temporary redirects, so they can be switched back on by deleting these lines.
-      ...["/why-exora", "/how-it-works", "/master-plan"].flatMap((p) => [
+      // Old address of the "Why Aurchards" page, kept so existing links still work.
+      { source: "/why-exora", destination: "/why-aurchards", permanent: true },
+      { source: "/why-exora/:path*", destination: "/why-aurchards", permanent: true },
+      ...["/why-aurchards", "/how-it-works", "/master-plan"].flatMap((p) => [
         { source: p, destination: "/", permanent: false },
         { source: `${p}/:path*`, destination: "/", permanent: false },
       ]),

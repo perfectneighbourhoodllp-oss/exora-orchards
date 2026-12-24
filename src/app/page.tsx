@@ -55,7 +55,7 @@ export default function Home() {
           </p>
           <div className="btn-row">
             <a href="#hero-form" className="btn btn--gold hero__mobile-cta">Book a site visit <IconArrow /></a>
-            <a href={waHref("Hi, I'd like to know more about Exora Orchards.")} className="btn btn--ghost-light" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> <span className="m-hide">Chat on </span>WhatsApp</a>
+            <a href={waHref("Hi, I'd like to know more about Aurchards.")} className="btn btn--ghost-light" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> <span className="m-hide">Chat on </span>WhatsApp</a>
           </div>
           </div>
           <HeroForm />
@@ -138,7 +138,7 @@ export default function Home() {
           <Reveal className="section-head">
             <span className="eyebrow">Who we are</span>
             <h2 id="team-title">A team that has done this before</h2>
-            <p>The team that built {site.sisterProject.name}, now running Exora Orchards.</p>
+            <p>The team that built {site.sisterProject.name}, now running Aurchards.</p>
           </Reveal>
           <Team showLink />
         </div>
@@ -153,7 +153,7 @@ export default function Home() {
             <p className="lead">On title, income, tax, water and exit. Fifty-plus answers, written plainly.</p>
             <div className="btn-row mt-2">
               <Link href="/faq" className="btn btn--ghost">Read all FAQs</Link>
-              <a href={waHref("Hi, I have a question about Exora Orchards.")} className="btn" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> Ask on WhatsApp</a>
+              <a href={waHref("Hi, I have a question about Aurchards.")} className="btn" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> Ask on WhatsApp</a>
             </div>
           </Reveal>
           <Reveal>

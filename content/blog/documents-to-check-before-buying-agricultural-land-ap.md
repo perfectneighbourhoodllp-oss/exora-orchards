@@ -105,9 +105,9 @@ For farmland, water is as important as title. Check existing borewells, their yi
 
 Confirm the land touches a public road, or that there is a recorded or written right of way through neighbouring land. A plot you cannot legally reach loses much of its value.
 
-## What Exora's team does, and what you still receive
+## What Aurchards' team does, and what you still receive
 
-At Exora Orchards we run these checks before land is offered to buyers. Our team commissions a title search on the farmer's link documents, a boundary survey of each plot, and a hydro-geological survey with pump tests before purchase. The full process is on our [how it works](/faq#land) page.
+At Aurchards we run these checks before land is offered to buyers. Our team commissions a title search on the farmer's link documents, a boundary survey of each plot, and a hydro-geological survey with pump tests before purchase. The full process is on our [how it works](/faq#land) page.
 
 This does not replace your own review. As a buyer, you should still receive:
 
@@ -117,10 +117,10 @@ This does not replace your own review. As a buyer, you should still receive:
 - The draft sale deed, so your lawyer can review it before registration
 - After registration, the registered sale deed in your own name and mutation into your name
 
-We encourage every buyer to have an independent lawyer review these papers. Our [why Exora page](/faq#water-risk) is open about the risks that paperwork cannot remove, such as crop and operator risk.
+We encourage every buyer to have an independent lawyer review these papers. Our [why Aurchards page](/faq#water-risk) is open about the risks that paperwork cannot remove, such as crop and operator risk.
 
 ## Conclusion
 
 The documents to check before buying agricultural land are not complicated individually, but each one covers a different gap. The title chain shows the seller can sell; Meebhoomi records confirm what the state recognises; the 22A and assigned land checks rule out deals that cannot be registered; and the site visit confirms the land, water and road are real. Use a lawyer who practises in the district, and treat this checklist as general information, not legal advice.
 
-If you would like to go through the documents for an Exora plot in person, you can [arrange a site visit to Penukonda](/contact).
+If you would like to go through the documents for an Aurchards plot in person, you can [arrange a site visit to Penukonda](/contact).

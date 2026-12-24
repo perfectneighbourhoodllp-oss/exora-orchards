@@ -79,13 +79,13 @@ Section 11AA of the SEBI Act describes a collective investment scheme (CIS). In 
 
 Only companies registered with SEBI for this purpose can run such schemes. Over the years, SEBI has acted against plantation and agricultural land schemes that took money from the public and promised returns without being registered. SEBI's own [FAQ on collective investment schemes](https://www.sebi.gov.in/sebi_data/faqfiles/oct-2024/1729231283214.pdf) explains the definition and how to raise a complaint.
 
-To be clear about where Exora Orchards stands: it is **not** a SEBI-registered scheme. Its structure, where you buy an identified plot from a farmer by registered sale deed and separately sign a farm service contract, with no promised return, is designed around this rule. But whether any arrangement falls within the CIS definition depends on its actual facts, and you should take your own legal advice before investing in any managed farmland project, including ours.
+To be clear about where Aurchards stands: it is **not** a SEBI-registered scheme. Its structure, where you buy an identified plot from a farmer by registered sale deed and separately sign a farm service contract, with no promised return, is designed around this rule. But whether any arrangement falls within the CIS definition depends on its actual facts, and you should take your own legal advice before investing in any managed farmland project, including ours.
 
 ## Checklist: questions to ask any provider
 
-Use this table with any project you are considering. The right-hand column shows how Exora Orchards answers each point.
+Use this table with any project you are considering. The right-hand column shows how Aurchards answers each point.
 
-| Question to ask | Warning sign | How Exora handles it |
+| Question to ask | Warning sign | How Aurchards handles it |
 |---|---|---|
 | Will I get a registered sale deed in my name? | Certificate, unit or allotment letter | Registered sale deed in your name, bought directly from the farmer |
 | Which survey number is my plot? | "Allotted later" or "share of estate" | Identified ½, 1 or 2 acre plots on a published master plan |
@@ -111,7 +111,7 @@ A clean structure protects your ownership. It does not protect your income. With
 - **Price crashes** at the mandi
 - **Operator risk**, if the farm team does a poor job
 
-Exora uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Exora](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
+Aurchards uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Aurchards](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
 
 ## Conclusion
 

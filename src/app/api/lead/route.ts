@@ -28,7 +28,7 @@ export async function POST(req: Request) {
     source: str(body.source, 40) || "website",
     page: str(body.page, 200),
     consent: body.consent === "yes",
-    project: "Exora Orchards",
+    project: "Aurchards",
     receivedAt: new Date().toISOString(),
     userAgent: req.headers.get("user-agent") ?? "",
   };

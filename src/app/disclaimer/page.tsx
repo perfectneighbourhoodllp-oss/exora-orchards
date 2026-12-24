@@ -2,7 +2,7 @@ import { PageHero } from "@/components/PageHero";
 import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
 
-export const metadata = pageMeta("Disclaimer", "Important information about projections, risks and the legal structure of Exora Orchards.", "/disclaimer");
+export const metadata = pageMeta("Disclaimer", "Important information about projections, risks and the legal structure of Aurchards.", "/disclaimer");
 
 export default function Disclaimer() {
   return (
@@ -13,7 +13,7 @@ export default function Disclaimer() {
           <h2>Projections, not guarantees</h2>
           <p>All yields, prices, incomes and percentages on this website are planning projections based on published Indian orchard data and our own cost estimates. They are not assured, guaranteed or minimum returns. Actual farm income depends on weather, pests, disease, water availability, market prices and farm management, and in some years there may be no payout.</p>
           <h2>Nature of the arrangement</h2>
-          <p>Buyers purchase identified agricultural land directly from the landowning farmer under a registered sale deed, and separately engage {site.company} under a farm management agreement to cultivate it. Exora Orchards is not a collective investment scheme, deposit, chit fund or mutual fund, and is not registered with or backed by SEBI or any government body.</p>
+          <p>Buyers purchase identified agricultural land directly from the landowning farmer under a registered sale deed, and separately engage {site.company} under a farm management agreement to cultivate it. Aurchards is not a collective investment scheme, deposit, chit fund or mutual fund, and is not registered with or backed by SEBI or any government body.</p>
           <h2>Eligibility</h2>
           <p>Under FEMA, NRIs, OCIs and foreign nationals cannot purchase agricultural land in India. The offering is open to resident Indians only.</p>
           <h2>Tax</h2>

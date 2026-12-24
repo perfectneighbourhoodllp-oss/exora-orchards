@@ -25,11 +25,11 @@ export function LogoMark({ title }: { title?: string }) {
   );
 }
 
-/** Exora Orchards wordmark (brand artwork). Light version for dark backgrounds; full colour once the header turns solid. */
+/** Aurchards wordmark (brand artwork). Light version for dark backgrounds; full colour once the header turns solid. */
 export function Logo() {
   return (
-    <Link href="/" className="logo" aria-label="Exora Orchards — home">
-      <Image className="logo__img logo__img--light" src="/images/logo-exora-orchards-light.png" alt="Exora Orchards" width={1131} height={254} priority sizes="220px" />
+    <Link href="/" className="logo" aria-label="Aurchards — home">
+      <Image className="logo__img logo__img--light" src="/images/logo-exora-orchards-light.png" alt="Aurchards" width={1131} height={254} priority sizes="220px" />
       <Image className="logo__img logo__img--color" src="/images/logo-exora-orchards.png" alt="" aria-hidden="true" width={1131} height={254} priority sizes="220px" />
     </Link>
   );

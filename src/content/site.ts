@@ -5,12 +5,12 @@
  */
 
 export const site = {
-  name: "Exora Orchards",
-  shortName: "Exora",
+  name: "Aurchards",
+  shortName: "Aurchards",
   tagline: "Own it. Grow it. Live it.",
   description:
     "Own registered pomegranate farmland at Penukonda on NH-44. Land in your name, a fully managed Bhagwa orchard, a 70:30 harvest share and an eco-village stay.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.exoraorchards.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.aurchards.com").replace(/\/$/, ""),
   locale: "en_IN",
   company: "Perfect Neighbourhood LLP",
   sisterProject: { name: "Exora Farms", detail: "managed date-palm project at Palasamudram, AP, 100% sold out" },
@@ -19,7 +19,7 @@ export const site = {
     phone: "+919379627377",
     phoneDisplay: "+91 93796 27377",
     whatsapp: "919379627377",
-    email: "hello@exoraorchards.com", // TODO: confirm mailbox
+    email: "hello@aurchards.com", // TODO: confirm mailbox
     address: {
       street: "3A Srinidhi Envoy, 4th Cross, Banaswadi",
       city: "Bengaluru",
@@ -157,6 +157,6 @@ export const nav = [
 export const navMore = [{ href: "/blog", label: "Blog" }] as const;
 
 export const telHref = `tel:${site.contact.phone}`;
-export const waHref = (text = "Hi, I'd like to know more about Exora Orchards.") =>
+export const waHref = (text = "Hi, I'd like to know more about Aurchards.") =>
   `https://wa.me/${site.contact.whatsapp}?text=${encodeURIComponent(text)}`;
 export const absoluteUrl = (path = "/") => `${site.url}${path === "/" ? "" : path}`;

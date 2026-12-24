@@ -93,9 +93,9 @@ Wilt is the other major threat to pomegranate, and it works quite differently. I
 
 Prevention rests on good drainage (raised beds help), avoiding waterlogging and root injury, controlling borers, removing and destroying wilted plants along with their root zone, and soil treatment as advised by ICAR-NRCP. Clean planting material and soil checks before planting matter here too.
 
-## How Exora's orchard-health programme applies this
+## How Aurchards' orchard-health programme applies this
 
-Exora Orchards is designed around these risks. The site at Penukonda is semi-arid, with roughly 550–600 mm of rain a year and low humidity for most of the year. That is less hospitable to blight than a wet, humid belt. On top of that, the orchard programme includes:
+Aurchards is designed around these risks. The site at Penukonda is semi-arid, with roughly 550–600 mm of rain a year and low humidity for most of the year. That is less hospitable to blight than a wet, humid belt. On top of that, the orchard programme includes:
 
 - Certified disease-free tissue-culture Bhagwa plants only
 - Wide 4.5 m × 3 m spacing on raised beds with drip irrigation, so the canopy and soil surface stay drier
@@ -104,7 +104,7 @@ Exora Orchards is designed around these risks. The site at Penukonda is semi-ari
 - Daily scouting, so infected parts are removed early
 - Fruit bagging to protect fruit quality
 
-None of this makes an orchard immune. A freak wet spell can still cause losses, and our projections allow for a severe year that pays nothing. We cover these risks openly on [why Exora](/faq#water-risk), and the [pomegranate page](/pomegranate) has more on the crop.
+None of this makes an orchard immune. A freak wet spell can still cause losses, and our projections allow for a severe year that pays nothing. We cover these risks openly on [why Aurchards](/faq#water-risk), and the [pomegranate page](/pomegranate) has more on the crop.
 
 ## Why investors should ask any provider about blight
 

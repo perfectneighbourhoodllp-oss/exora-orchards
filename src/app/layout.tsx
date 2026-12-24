@@ -17,8 +17,8 @@ const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Exora Orchards | Managed Pomegranate Farmland near Bengaluru",
-    template: "%s | Exora Orchards",
+    default: "Aurchards | Managed Pomegranate Farmland near Bengaluru",
+    template: "%s | Aurchards",
   },
   description: site.description,
   applicationName: site.name,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "farmland investment India",
     "Bhagwa pomegranate orchard",
     "agricultural land for sale near Bangalore",
-    "Exora Orchards",
+    "Aurchards",
   ],
   authors: [{ name: site.company }],
   creator: site.company,
@@ -43,10 +43,10 @@ export const metadata: Metadata = {
     locale: site.locale,
     url: "/",
     siteName: site.name,
-    title: "Exora Orchards | Own a Pomegranate Orchard near Bengaluru",
+    title: "Aurchards | Own a Pomegranate Orchard near Bengaluru",
     description: site.description,
   },
-  twitter: { card: "summary_large_image", title: "Exora Orchards", description: site.description },
+  twitter: { card: "summary_large_image", title: "Aurchards", description: site.description },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-video-preview": -1, "max-snippet": -1 } },
   category: "agriculture",
 };
@@ -92,7 +92,7 @@ const orgLd = {
     {
       "@type": "Place",
       "@id": `${site.url}/#orchard`,
-      name: "Exora Orchards, Penukonda",
+      name: "Aurchards, Penukonda",
       description: `${site.farm.acres}-acre managed ${site.farm.crop} orchard on the NH-44 Bengaluru–Hyderabad corridor.`,
       address: { "@type": "PostalAddress", addressLocality: "Penukonda", addressRegion: "Andhra Pradesh", addressCountry: "IN" },
       geo: { "@type": "GeoCoordinates", latitude: site.farm.geo.lat, longitude: site.farm.geo.lng },

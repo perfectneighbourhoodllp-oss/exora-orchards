@@ -10,7 +10,7 @@ faqs:
   - q: "Do I get a registered sale deed with managed farmland?"
     a: "In a genuine managed farmland project, yes. You buy an identified piece of agricultural land and it is registered in your own name at the sub-registrar's office. If a provider offers only a certificate, unit or allotment letter, you are not buying land."
   - q: "Can I visit my plot or stay there?"
-    a: "Usually you can visit any time, since the land is yours. Whether you can build or stay depends on the agreement. At Exora Orchards the plots stay fully under orchard during the agreement, and owners use a shared stay cluster on a common parcel instead."
+    a: "Usually you can visit any time, since the land is yours. Whether you can build or stay depends on the agreement. At Aurchards the plots stay fully under orchard during the agreement, and owners use a shared stay cluster on a common parcel instead."
   - q: "What happens to my plot if the operator stops working?"
     a: "The land remains in your name because the title was never transferred to the operator. You would need to find another farm manager or farm it yourself, which is why the operator's track record and the termination terms in the agreement matter."
   - q: "Can NRIs buy managed farmland near Bangalore?"
@@ -52,9 +52,9 @@ There are three common ways people near Bengaluru try to put money into farmland
 
 Buying a plot on your own gives you full control, but most city-based buyers find that an untended plot earns nothing and quickly attracts encroachment or neglect. Units and certificates remove the work but also remove the land, which is the whole reason to own farmland. We cover the warning signs of those schemes in [is managed farmland safe? Red flags to watch for](/blog/is-managed-farmland-safe-red-flags).
 
-## How ownership, the agreement and profit share work: the Exora example
+## How ownership, the agreement and profit share work: the Aurchards example
 
-To make this concrete, here is how it works at Exora Orchards, a 100-acre pomegranate project on NH-44 at Penukonda in Andhra Pradesh, about 120 km from Bengaluru Airport.
+To make this concrete, here is how it works at Aurchards, a 100-acre pomegranate project on NH-44 at Penukonda in Andhra Pradesh, about 120 km from Bengaluru Airport.
 
 ### 1. You buy an identified plot
 
@@ -119,4 +119,4 @@ Have a lawyer read both the sale deed and the farm management agreement before y
 
 Managed farmland near Bangalore can be a sensible way to own productive land without farming it yourself, provided the land is genuinely yours, the agreement is clear, and you accept that farm income rises and falls with the season. Ask the hard questions, read the documents and see the land with your own eyes.
 
-If you'd like to see how the plots are laid out at Exora Orchards, you can explore the [master plan](/contact) and then plan a visit when you're ready.
+If you'd like to see how the plots are laid out at Aurchards, you can explore the [master plan](/contact) and then plan a visit when you're ready.

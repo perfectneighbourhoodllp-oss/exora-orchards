@@ -8,19 +8,19 @@ import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
 
 export const metadata = pageMeta(
-  "Why Exora Orchards",
-  "100% registered land ownership, projected 10–15% farm income from Year 3, IIM Ahmedabad alumnus leadership and 15+ years of pomegranate expertise. See why Exora Orchards is built differently, and the risks we manage.",
-  "/why-exora",
+  "Why Aurchards",
+  "100% registered land ownership, projected 10–15% farm income from Year 3, IIM Ahmedabad alumnus leadership and 15+ years of pomegranate expertise. See why Aurchards is built differently, and the risks we manage.",
+  "/why-aurchards",
 );
 
 export default function WhyExora() {
   return (
     <>
       <PageHero
-        eyebrow="Why Exora"
+        eyebrow="Why Aurchards"
         title={<>Premium farmland, <em>honestly managed</em></>}
-        lead="Four things set Exora Orchards apart. Each one exists to protect the person who owns the land."
-        crumbs={[{ name: "Why Exora", href: "/why-exora" }]}
+        lead="Four things set Aurchards apart. Each one exists to protect the person who owns the land."
+        crumbs={[{ name: "Why Aurchards", href: "/why-aurchards" }]}
         image="/images/aerial-1.jpg"
       />
       <div style={{ height: "clamp(2rem, 1.5rem + 3vw, 4rem)" }} />
@@ -31,7 +31,7 @@ export default function WhyExora() {
           <Reveal className="section-head">
             <span className="eyebrow">Not a 1990s plantation scheme</span>
             <h2 id="diff-title">What you get here that older schemes never gave</h2>
-            <p>Teak and plantation schemes sold units, promised fixed returns and waited decades for one harvest. We built Exora Orchards to be the opposite.</p>
+            <p>Teak and plantation schemes sold units, promised fixed returns and waited decades for one harvest. We built Aurchards to be the opposite.</p>
           </Reveal>
           <Reveal className="compare">
             <div className="compare__col compare__col--them">
@@ -45,7 +45,7 @@ export default function WhyExora() {
               </ul>
             </div>
             <div className="compare__col compare__col--us">
-              <h3>Exora Orchards</h3>
+              <h3>Aurchards</h3>
               <ul>
                 <li>A specific, surveyed plot registered in your name</li>
                 <li>Income is a 70% share of what the orchard actually earns</li>
@@ -62,7 +62,7 @@ export default function WhyExora() {
         <div className="container split">
           <Reveal>
             <div className="media-frame">
-              <Image src="/images/aerial-4.jpg" alt="Orchard rows and internal roads at Exora Orchards" fill sizes="(max-width: 960px) 100vw, 600px" />
+              <Image src="/images/aerial-4.jpg" alt="Orchard rows and internal roads at Aurchards" fill sizes="(max-width: 960px) 100vw, 600px" />
             </div>
           </Reveal>
           <Reveal>
@@ -93,7 +93,7 @@ export default function WhyExora() {
           <Reveal className="card card--wine mt-3">
             <h3>No assured returns. On purpose.</h3>
             <p>
-              We do not promise a fixed percentage. Your income is a share of what the orchard actually earns. That is how honest farming works, and it keeps Exora Orchards a farm service rather than an investment scheme.
+              We do not promise a fixed percentage. Your income is a share of what the orchard actually earns. That is how honest farming works, and it keeps Aurchards a farm service rather than an investment scheme.
             </p>
           </Reveal>
         </div>

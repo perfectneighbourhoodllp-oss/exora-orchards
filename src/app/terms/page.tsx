@@ -5,7 +5,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "Terms of Use",
-  "The terms that apply when you use the Exora Orchards website, including projections, contact consent, content ownership and governing law.",
+  "The terms that apply when you use the Aurchards website, including projections, contact consent, content ownership and governing law.",
   "/terms",
 );
 
@@ -23,7 +23,7 @@ export default function Terms() {
 
           <h2>1. Information only, not an offer</h2>
           <p>
-            The content on this website is general information about Exora Orchards. It is not an offer, invitation or solicitation to buy land or
+            The content on this website is general information about Aurchards. It is not an offer, invitation or solicitation to buy land or
             any other product, and it is not investment, legal or tax advice. A purchase is governed only by the registered sale deed and the farm
             management agreement you sign. If anything on this website differs from those documents, the signed documents prevail.
           </p>
@@ -42,7 +42,7 @@ export default function Terms() {
 
           <h2>4. Your enquiries and contact consent</h2>
           <p>
-            When you submit a form, you confirm that the details are yours and accurate, and you agree that our team may contact you about Exora
+            When you submit a form, you confirm that the details are yours and accurate, and you agree that our team may contact you about Aurchards
             Orchards by call, SMS, WhatsApp or email, even if your number is registered on the DND list. You can ask us to stop at any time by
             replying &ldquo;STOP&rdquo; on WhatsApp or writing to {site.contact.email}. How we handle your data is explained in our{" "}
             <Link href="/privacy">privacy policy</Link>.

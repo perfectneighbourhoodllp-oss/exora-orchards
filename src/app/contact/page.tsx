@@ -7,7 +7,7 @@ import { site, telHref, waHref } from "@/content/site";
 
 export const metadata = pageMeta(
   "Book a Site Visit",
-  "Book a free weekend site visit to Exora Orchards at Penukonda, or call +91 93796 27377. Office at Banaswadi, Bengaluru.",
+  "Book a free weekend site visit to Aurchards at Penukonda, or call +91 93796 27377. Office at Banaswadi, Bengaluru.",
   "/contact",
 );
 
@@ -48,7 +48,7 @@ export default function Contact() {
                 </a>
               ))}
             </div>
-            <p className="footnote">Exora Orchards is open to resident Indians only. Under FEMA, NRIs, OCIs and foreign nationals cannot buy agricultural land in India.</p>
+            <p className="footnote">Aurchards is open to resident Indians only. Under FEMA, NRIs, OCIs and foreign nationals cannot buy agricultural land in India.</p>
           </Reveal>
         </div>
       </section>

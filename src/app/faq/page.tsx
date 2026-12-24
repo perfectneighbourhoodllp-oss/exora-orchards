@@ -7,7 +7,7 @@ import { pageMeta } from "@/content/meta";
 
 export const metadata = pageMeta(
   "FAQs: Managed Pomegranate Farmland",
-  "Straight answers on land title, the 70:30 share, projected income, tax, water, blight, lock-in and exit at Exora Orchards, Penukonda.",
+  "Straight answers on land title, the 70:30 share, projected income, tax, water, blight, lock-in and exit at Aurchards, Penukonda.",
   "/faq",
 );
 

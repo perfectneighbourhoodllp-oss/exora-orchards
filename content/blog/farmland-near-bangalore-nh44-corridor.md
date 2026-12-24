@@ -94,7 +94,7 @@ Our checklist of [documents to check before buying agricultural land in AP](/blo
 
 ## Case study: Penukonda on the NH-44 corridor
 
-Exora Orchards is a 100-acre contiguous site at Penukonda in Sri Sathya Sai district, Andhra Pradesh. Here is how it scores against the factors above, including its weak points.
+Aurchards is a 100-acre contiguous site at Penukonda in Sri Sathya Sai district, Andhra Pradesh. Here is how it scores against the factors above, including its weak points.
 
 **Drive time.** The site is on NH-44, the national highway that runs from Srinagar to Kanyakumari and links Bengaluru with Hyderabad ([NICDC](https://nicdc.in/projects/12-new-projects/orvakal-andhra-pradesh)). Kempegowda International Airport, on the north side of Bengaluru, is about 120 km away, and Hebbal about 145 km. This is not a quick evening trip. It suits a buyer who visits every few weeks.
 
@@ -104,7 +104,7 @@ Exora Orchards is a 100-acre contiguous site at Penukonda in Sri Sathya Sai dist
 
 **Soil and climate.** The area is semi-arid, with about 550–600 mm of rain a year, a long dry season, low humidity and red sandy loam soils. That suits Bhagwa pomegranate, which prefers dry weather. Bhagwa is also India's main export variety, which matters for price.
 
-**Water.** This is the hardest factor here. Low rainfall means the orchard relies on borewells. Exora's plan includes a hydro-geological survey and pump tests before purchase, lined farm ponds, recharge work and drip irrigation. Even so, a long drought remains a real risk, and we list it among the project's key risks.
+**Water.** This is the hardest factor here. Low rainfall means the orchard relies on borewells. Aurchards' plan includes a hydro-geological survey and pump tests before purchase, lined farm ponds, recharge work and drip irrigation. Even so, a long drought remains a real risk, and we list it among the project's key risks.
 
 **Legal ease.** Andhra Pradesh does not restrict buyers by farmer status. Each buyer purchases an identified plot directly from the farmer through a registered sale deed in their own name. The project is open to resident Indians only.
 

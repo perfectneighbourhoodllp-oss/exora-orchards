@@ -125,7 +125,7 @@ Whether a specific survey number is rural depends on census data and measured di
 
 ## How a managed-farmland owner's 70% share is usually treated
 
-In a managed-farmland model like Exora Orchards, you buy an identified plot by registered sale deed in your own name, and an operator farms it under a farm management agreement. Net farm profit from selling the crop is shared 70% to landowners and 30% to the operator. You can read the full structure on [how it works](/faq#returns).
+In a managed-farmland model like Aurchards, you buy an identified plot by registered sale deed in your own name, and an operator farms it under a farm management agreement. Net farm profit from selling the crop is shared 70% to landowners and 30% to the operator. You can read the full structure on [how it works](/faq#returns).
 
 Because the land is yours, it is used for agriculture, and your share comes from selling produce grown on it, this 70% share **should normally qualify as agricultural income**. A few things can change that, such as an agreement that describes the payment as a fixed fee or interest, or income from processing the fruit. So confirm the treatment with a chartered accountant using your actual agreement.
 

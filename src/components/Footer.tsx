@@ -50,7 +50,7 @@ export function Footer() {
 
         <div className="footer-legal">
           <p style={{ margin: 0 }}>
-            Agriculture carries risks from weather, pests, disease, water availability and market prices. All yields, prices and incomes on this website are planning projections, not assured or guaranteed returns. Exora Orchards is not a collective investment scheme, deposit or mutual fund. Land is purchased directly from the farmer under a registered sale deed. Open to resident Indians only. Please read the sale deed and farm management agreement and take independent legal, tax and financial advice before investing.
+            Agriculture carries risks from weather, pests, disease, water availability and market prices. All yields, prices and incomes on this website are planning projections, not assured or guaranteed returns. Aurchards is not a collective investment scheme, deposit or mutual fund. Land is purchased directly from the farmer under a registered sale deed. Open to resident Indians only. Please read the sale deed and farm management agreement and take independent legal, tax and financial advice before investing.
           </p>
           <div className="footer-legal__row">
             <span>© {year} {site.company}. All rights reserved.</span>

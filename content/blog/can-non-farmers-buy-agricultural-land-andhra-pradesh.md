@@ -53,7 +53,7 @@ This is the one buyer-side rule that cannot be worked around. RBI's [Master Dire
 
 Inheritance is treated differently. An NRI or OCI who inherits agricultural land can hold it, subject to the rules on sale and repatriation. RBI also answers common questions in its [FAQ on purchase of immovable property](https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=1855).
 
-A practical point: some buyers become NRIs after purchase, for example on a job move abroad. How the rules apply then depends on facts, so get specific advice. For this reason, Exora Orchards is open only to resident Indians.
+A practical point: some buyers become NRIs after purchase, for example on a job move abroad. How the rules apply then depends on facts, so get specific advice. For this reason, Aurchards is open only to resident Indians.
 
 ## Land-side risks: assigned land and the 22A prohibited list
 
@@ -105,7 +105,7 @@ Many buyers purchase with a spouse, sibling or friend. In AP, joint ownership on
 - **Agree in writing** how a sale, exit or inheritance will work if one co-owner wants out.
 - **Each co-owner must be a resident Indian.** The FEMA bar applies to each person individually.
 
-In managed farmland, each buyer usually buys an identified plot with its own survey sub-division, rather than an undivided share in a large parcel. That is how [Exora Orchards works](/faq#returns): you buy an identified plot directly from the farmer through a registered sale deed in your own name, then sign a separate farm management agreement. The title stays with you. The risks of this model, including operator risk, are set out on our [why Exora page](/faq#water-risk).
+In managed farmland, each buyer usually buys an identified plot with its own survey sub-division, rather than an undivided share in a large parcel. That is how [Aurchards works](/faq#returns): you buy an identified plot directly from the farmer through a registered sale deed in your own name, then sign a separate farm management agreement. The title stays with you. The risks of this model, including operator risk, are set out on our [why Aurchards page](/faq#water-risk).
 
 ## What a lawyer should check before you pay
 

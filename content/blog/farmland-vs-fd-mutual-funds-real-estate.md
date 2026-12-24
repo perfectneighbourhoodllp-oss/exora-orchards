@@ -13,7 +13,7 @@ faqs:
   - q: "Can I put all my savings into farmland?"
     a: "We would not suggest it. Farmland is illiquid and depends on weather, disease and crop prices. It works best as one part of a portfolio, using money you will not need for at least five years."
   - q: "How much do I need to invest in managed farmland?"
-    a: "At Exora Orchards, plots come in ½, 1 and 2 acre sizes, so the amount depends on the plot and the all-in price per acre. Our team can share current pricing on a call or site visit."
+    a: "At Aurchards, plots come in ½, 1 and 2 acre sizes, so the amount depends on the plot and the all-in price per acre. Our team can share current pricing on a call or site visit."
   - q: "Does farmland give rental-style monthly income?"
     a: "No. A fruit orchard pays after each harvest season, once the fruit is sold and costs are recovered. The first harvest comes in Year 2, so the first year pays nothing."
 ---
@@ -46,7 +46,7 @@ This guide compares five options side by side, including where farmland loses.
 
 **Residential property.** According to ANAROCK data [reported by Business Today](https://www.businesstoday.in/personal-finance/real-estate/story/top-housing-markets-deliver-up-to-125-price-appreciation-rental-yields-rise-by-100-bps-anarock-547053-2026-08-04) in August 2026, Bengaluru's average rental yield rose to 4.6% and Hyderabad's to 3.6% by Q2 2026. These are gross yields, before maintenance, property tax, repairs and vacant months. The same report puts Bengaluru's average price at ₹9,450 per sq ft, so a 1,000 sq ft flat costs about ₹95 lakh before registration and interiors. With ₹15–50 lakh, most people would need a home loan.
 
-**Managed farmland.** At Exora Orchards, the landowner's share in the base case is a **projected** 10–15% a year from Year 3, depending on the all-in price per acre. Conservative years are lower, and in a severe year the projection is **no payout at all**. Year 1 pays nothing, and Year 2 brings a smaller first harvest income. Read [how it works](/faq#land) for the profit-sharing structure.
+**Managed farmland.** At Aurchards, the landowner's share in the base case is a **projected** 10–15% a year from Year 3, depending on the all-in price per acre. Conservative years are lower, and in a severe year the projection is **no payout at all**. Year 1 pays nothing, and Year 2 brings a smaller first harvest income. Read [how it works](/faq#land) for the profit-sharing structure.
 
 ## The big comparison table
 
@@ -73,7 +73,7 @@ Agricultural income is exempt under section 10(1), but it is added to your other
 
 It is only fair to be clear about this.
 
-- **Liquidity.** You cannot sell a part of an orchard in an emergency. Exora has a 5-year lock-in. After that you can continue, use assisted resale, or use buy-back as set out in the agreement. None of these is as quick as redeeming a fund.
+- **Liquidity.** You cannot sell a part of an orchard in an emergency. Aurchards has a 5-year lock-in. After that you can continue, use assisted resale, or use buy-back as set out in the agreement. None of these is as quick as redeeming a fund.
 - **Risk.** Pomegranate faces bacterial blight, wilt, water shortage and price swings. One bad season can wipe out that year's income. Our [risks page](/faq#water-risk) explains each risk and how we manage it.
 - **Regulation.** Mutual funds and shares are regulated by SEBI, and FDs by RBI. Managed farmland is not a SEBI-registered scheme. Your protection comes from the registered sale deed in your name and the farm management agreement, so read both with a lawyer. Our guide to [red flags in managed farmland](/blog/is-managed-farmland-safe-red-flags) lists what to check.
 - **Track record.** A fund shows years of audited returns. A new orchard has none until it starts bearing fruit.

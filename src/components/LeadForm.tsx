@@ -55,7 +55,7 @@ export function LeadForm({ source = "website", title = "Book a guided site visit
         </div>
         <h3>Thank you. We'll call you shortly.</h3>
         <p className="muted">Our team usually responds within a few working hours. Prefer to chat now?</p>
-        <a className="btn" href={waHref("Hi, I just requested a site visit for Exora Orchards.")} target="_blank" rel="noopener noreferrer">
+        <a className="btn" href={waHref("Hi, I just requested a site visit for Aurchards.")} target="_blank" rel="noopener noreferrer">
           <IconWhatsApp /> Continue on WhatsApp
         </a>
       </div>
@@ -128,7 +128,7 @@ export function LeadForm({ source = "website", title = "Book a guided site visit
         <label className="consent">
           <input type="checkbox" name="consent" value="yes" aria-invalid={!!errors.consent} />
           <span>
-            I agree to be contacted by Exora Orchards by call, SMS or WhatsApp, and I have read the <Link href="/privacy" className="text-link" style={{ borderBottomWidth: 1 }}>privacy policy</Link>.
+            I agree to be contacted by Aurchards by call, SMS or WhatsApp, and I have read the <Link href="/privacy" className="text-link" style={{ borderBottomWidth: 1 }}>privacy policy</Link>.
           </span>
         </label>
         {errors.consent ? <p className="error">{errors.consent}</p> : null}

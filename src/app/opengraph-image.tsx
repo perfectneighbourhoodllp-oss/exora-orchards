@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Exora Orchards: managed pomegranate farmland at Penukonda, near Bengaluru";
+export const alt = "Aurchards: managed pomegranate farmland at Penukonda, near Bengaluru";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

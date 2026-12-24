@@ -150,7 +150,7 @@ export function MarketSources() {
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="text-link" style={{ borderBottomWidth: 1, fontWeight: 600 }}>{s.label}</a></li>
           ))}
         </ul>
-        <p className="footnote">Market data are third-party estimates current to 2025 and are shown for context only. They are not projections of Exora Orchards' income.</p>
+        <p className="footnote">Market data are third-party estimates current to 2025 and are shown for context only. They are not projections of Aurchards' income.</p>
       </div>
     </section>
   );

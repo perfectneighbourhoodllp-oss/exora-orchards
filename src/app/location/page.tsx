@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "Location: Penukonda on NH-44",
-  "Exora Orchards is at Penukonda, Andhra Pradesh, on the NH-44 Bengaluru–Hyderabad corridor, ~25 km from Kia India and ~120 km from Bengaluru Airport.",
+  "Aurchards is at Penukonda, Andhra Pradesh, on the NH-44 Bengaluru–Hyderabad corridor, ~25 km from Kia India and ~120 km from Bengaluru Airport.",
   "/location",
 );
 
@@ -39,7 +39,7 @@ export default function Location() {
           <Reveal>
             <div className="map-frame">
               <iframe
-                title="Map of the Exora Orchards site near Penukonda, Andhra Pradesh"
+                title="Map of the Aurchards site near Penukonda, Andhra Pradesh"
                 src={`https://www.google.com/maps?q=${lat},${lng}&z=12&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
