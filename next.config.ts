@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
         source: "/:path((?!google6468c647434ad3b6\\.html$).*)",
         has: [{ type: "host", value: "(www\\.)?exoraorchards\\.com" }],
         destination: "https://www.aurchards.com/:path",
-        permanent: true,
+        statusCode: 301, // 301 (not Next's default 308) so Search Console's Change of address validates cleanly
       },
       { source: "/returns", destination: "/", permanent: true },
       { source: "/blog/pomegranate-farming-profit-per-acre", destination: "/blog", permanent: true },
