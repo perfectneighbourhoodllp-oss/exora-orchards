@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
       },
       { source: "/returns", destination: "/", permanent: true },
       { source: "/blog/pomegranate-farming-profit-per-acre", destination: "/blog", permanent: true },
+      { source: "/blog/farmland-vs-fd-mutual-funds-real-estate", destination: "/blog", permanent: true },
+      { source: "/blog/is-agricultural-income-tax-free-india", destination: "/blog/agricultural-income-tax-benefits-india", permanent: true },
       // Pages hidden for now: temporary redirects, so they can be switched back on by deleting these lines.
       // Old address of the "Why Aurchards" page, kept so existing links still work.
       { source: "/why-exora", destination: "/why-aurchards", permanent: true },

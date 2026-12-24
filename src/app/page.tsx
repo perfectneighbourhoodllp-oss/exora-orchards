@@ -8,7 +8,6 @@ import { JsonLd } from "@/components/JsonLd";
 import { PostCard } from "@/components/PostCard";
 import { getAllPosts } from "@/lib/blog";
 import { Amenities } from "@/components/Amenities";
-import { AssetClasses } from "@/components/AssetClasses";
 import { FarmGallery } from "@/components/FarmGallery";
 import { Glance } from "@/components/Glance";
 import { SalesChannels } from "@/components/SalesChannels";
@@ -27,7 +26,7 @@ const homeFaqs = [
   "How does the 70:30 share work?",
   "Are returns assured or guaranteed?",
   "Is there an annual maintenance fee from Year 3?",
-  "Is the income tax-free?",
+  "What are the tax benefits on the income?",
   "What is the lock-in, and what are my options after it?",
 ].map((q) => allFaqs.find((f) => f.q === q)!);
 
@@ -64,7 +63,7 @@ export default function Home() {
             <div className="hero__stat"><strong>{site.farm.acres}</strong><span className="hero__stat-long">acres, one contiguous orchard</span><span className="hero__stat-short">Acres</span></div>
             <div className="hero__stat"><strong>Lifetime</strong><span className="hero__stat-long">eco-village access for your family</span><span className="hero__stat-short">Eco-village access</span></div>
             <div className="hero__stat"><strong>Year {site.farm.firstHarvestYear}</strong><span className="hero__stat-long">first harvest, every year after</span><span className="hero__stat-short">First harvest</span></div>
-            <div className="hero__stat hero__stat--tax"><strong>Tax-free*</strong><span className="hero__stat-long">qualifying agricultural income</span><span className="hero__stat-short">Agri income</span></div>
+            <div className="hero__stat hero__stat--tax"><strong>Tax benefits*</strong><span className="hero__stat-long">qualifying agricultural income</span><span className="hero__stat-short">Agri income</span></div>
           </div>
           <p className="hero__tax-note">* <span className="m-hide">Qualifying agricultural income is exempt from income tax. It may affect the tax rate on your other income. </span><span className="hero__tax-short">On qualifying agricultural income; it may affect the rate on other income. </span><Link href="/faq#returns">Tax details</Link>.</p>
         </div>
@@ -78,9 +77,6 @@ export default function Home() {
 
       {/* 4 · At a glance */}
       <Glance />
-
-      {/* 5 · Investment asset classes */}
-      <AssetClasses />
 
       {/* 6 · Track record */}
       <TrackRecord />

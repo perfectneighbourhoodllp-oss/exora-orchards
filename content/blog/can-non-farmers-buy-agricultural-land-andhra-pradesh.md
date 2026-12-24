@@ -94,7 +94,7 @@ The 1.5% transfer duty is confirmed in this [IGRS AP note on transfer duty](http
 
 On a ₹15 lakh plot, 7.5% works out to roughly ₹1.13 lakh, assuming the government value is not higher than the price. Add your lawyer's fee and any survey cost on top.
 
-Tax on the land and on farm income is a separate topic. See [is agricultural income tax free in India](/blog/is-agricultural-income-tax-free-india), and confirm your own position with a chartered accountant.
+Tax on the land and on farm income is a separate topic. See [agricultural income tax benefits in India](/blog/agricultural-income-tax-benefits-india), and confirm your own position with a chartered accountant.
 
 ## Joint and group buying
 

@@ -182,7 +182,7 @@ export const compareRows: { label: string; values: Record<OptionKey, string>; ex
   { label: "Proof of ownership", exoraWins: true, values: { exora: "Sale deed, passbook & khata in your name", fd: "Deposit receipt", market: "Demat or fund statement", property: "Sale deed" } },
   { label: "You earn from", values: { exora: "Every harvest", fd: "Interest", market: "Price rises", property: "Rent" } },
   { label: "Value can grow from", exoraWins: true, values: { exora: "Land value + harvest income", fd: "Fixed interest only", market: "Market price only", property: "Price + rent" } },
-  { label: "Tax on income", exoraWins: true, values: { exora: "Tax-free*", fd: "Taxable", market: "Taxable", property: "Taxable" } },
+  { label: "Tax on income", exoraWins: true, values: { exora: "Tax benefits*", fd: "Taxable", market: "Taxable", property: "Taxable" } },
   { label: "A real asset you can see", exoraWins: true, values: { exora: "Yes: land and ~300 trees an acre", fd: "No", market: "No", property: "Yes" } },
   { label: "Who does the work", exoraWins: true, values: { exora: "Our farm team", fd: "The bank", market: "You or a fund manager", property: "You, or tenants and upkeep" } },
   { label: "Visit and enjoy it", exoraWins: true, values: { exora: "Cottage stays, shareable with family", fd: "No", market: "No", property: "Only if you live in it" } },

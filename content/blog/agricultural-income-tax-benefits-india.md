@@ -1,9 +1,9 @@
 ---
-title: "Is Agricultural Income Tax Free in India? A Plain 2026 Guide"
-description: "Is agricultural income tax free in India? Learn how Section 10(1), partial integration, ITR-2 and rural land rules work, with a worked example you can follow."
+title: "Agricultural Income Tax Benefits in India: A Plain 2026 Guide"
+description: "What are the tax benefits of agricultural income in India? Learn how Section 10(1), partial integration, ITR-2 and rural land rules work, with a worked example you can follow."
 date: "2026-10-02"
 category: "Legal & tax"
-keywords: ["is agricultural income tax free in india", "agricultural income tax exemption", "partial integration of agricultural income", "capital gains on rural agricultural land", "tax on managed farmland income"]
+keywords: ["agricultural income tax benefits india", "agricultural income tax exemption", "partial integration of agricultural income", "capital gains on rural agricultural land", "tax on managed farmland income"]
 cover: "/images/why/harvest-crates.jpg"
 coverAlt: "Crates of harvested Bhagwa pomegranates being loaded onto a truck in the orchard"
 coverPos: "50% 40%"
@@ -20,7 +20,7 @@ faqs:
     a: "No. The Income-tax Act, 2025 came into force on 1 April 2026, and the government has said it does not change the underlying tax policy. Section numbers and terms have changed, so ask your CA for the new references."
 ---
 
-Yes, agricultural income is tax free in India, in the sense that it is exempt under section 10(1) of the Income-tax Act. But it is not completely invisible. If you also earn a salary or business income, your farm income can push that other income into a higher tax slab through a rule called partial integration.
+Agricultural income has real tax benefits in India: it is exempt under section 10(1) of the Income-tax Act. But it is not completely invisible. If you also earn a salary or business income, your farm income can push that other income into a higher tax slab through a rule called partial integration.
 
 ## Key takeaways
 
@@ -58,7 +58,7 @@ The key test is that the income must come from **land, used for agriculture**. I
 
 The processing line matters. Selling graded fresh pomegranates is farming. Turning them into packaged juice is manufacturing, and that part of the income is not agricultural. [ClearTax's agricultural income guide](https://cleartax.in/s/agricultural-income) lists more examples, including court cases on butter-making and forest trees.
 
-## Is agricultural income tax free in India if you also have a salary?
+## What are the tax benefits if you also have a salary?
 
 This is where partial integration comes in. Your farm income itself is not taxed, but it is used to decide the rate at which your other income is taxed.
 
@@ -129,11 +129,11 @@ In a managed-farmland model like Aurchards, you buy an identified plot by regist
 
 Because the land is yours, it is used for agriculture, and your share comes from selling produce grown on it, this 70% share **should normally qualify as agricultural income**. A few things can change that, such as an agreement that describes the payment as a fixed fee or interest, or income from processing the fruit. So confirm the treatment with a chartered accountant using your actual agreement.
 
-Remember too that any income figure in a managed project is a projection, and a severe year may pay nothing. See how this compares with other options in [farmland vs FD, mutual funds and real estate](/blog/farmland-vs-fd-mutual-funds-real-estate).
+Remember too that any income figure in a managed project is a projection, and a severe year may pay nothing.
 
 ## Conclusion
 
-So, is agricultural income tax free in India? Largely, yes. It is exempt, but it can raise the rate on your other income, it must be reported, and the sale of the land is a separate question that depends on location. The law has a new home in the Income-tax Act, 2025, but the principles are the same.
+So, what are the tax benefits of agricultural income in India? The main one is that it is exempt, but it can raise the rate on your other income, it must be reported, and the sale of the land is a separate question that depends on location. The law has a new home in the Income-tax Act, 2025, but the principles are the same.
 
 Before you buy, check the land papers carefully. Our guide to [documents to check before buying agricultural land in AP](/blog/documents-to-check-before-buying-agricultural-land-ap) is a good place to start. And if you want to see the orchard and the records for yourself, you are welcome to [book a site visit](/contact).
 
