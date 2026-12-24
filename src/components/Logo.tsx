@@ -29,8 +29,8 @@ export function LogoMark({ title }: { title?: string }) {
 export function Logo() {
   return (
     <Link href="/" className="logo" aria-label="Aurchards — home">
-      <Image className="logo__img logo__img--light" src="/images/logo-exora-orchards-light.png" alt="Aurchards" width={1131} height={254} priority sizes="220px" />
-      <Image className="logo__img logo__img--color" src="/images/logo-exora-orchards.png" alt="" aria-hidden="true" width={1131} height={254} priority sizes="220px" />
+      <Image className="logo__img logo__img--light" src="/images/logo-aurchards-light.svg" alt="Aurchards" width={1012} height={203} priority unoptimized />
+      <Image className="logo__img logo__img--color" src="/images/logo-aurchards.svg" alt="" aria-hidden="true" width={1012} height={203} priority unoptimized />
     </Link>
   );
 }

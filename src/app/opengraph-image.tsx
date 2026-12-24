@@ -9,7 +9,7 @@ export const contentType = "image/png";
 export default async function OgImage() {
   const photo = await readFile(join(process.cwd(), "public/images/aerial-1.jpg"));
   const src = `data:image/jpeg;base64,${photo.toString("base64")}`;
-  const logo = await readFile(join(process.cwd(), "public/images/logo-exora-orchards-light.png"));
+  const logo = await readFile(join(process.cwd(), "public/images/logo-aurchards-light.png"));
   const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
   return new ImageResponse(
     (
@@ -20,7 +20,7 @@ export default async function OgImage() {
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, position: "relative", width: "100%" }}>
           <div style={{ display: "flex" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={logoSrc} alt="" width={356} height={80} />
+            <img src={logoSrc} alt="" width={398} height={80} />
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 72, color: "#fff", lineHeight: 1.05 }}>Own it. Grow it.</div>
