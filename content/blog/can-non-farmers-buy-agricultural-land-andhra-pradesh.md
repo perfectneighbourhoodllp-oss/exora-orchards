@@ -45,7 +45,7 @@ The 2020 amendment is still in force, but it remains politically debated. As rec
 
 Andhra Pradesh has a land ceiling law, the Andhra Pradesh Land Reforms (Ceiling on Agricultural Holdings) Act, 1973. It caps how much agricultural land a family unit can hold. The limit varies with the class of land (wet, irrigated or dry), so it is measured in "standard holdings" rather than a single acre figure.
 
-For a buyer looking at a ½, 1 or 2 acre plot, the ceiling is very unlikely to matter. It becomes relevant if you or your family already hold large areas of farmland. If that is you, ask your lawyer to add up your family's total holdings before you buy more.
+For a buyer looking at a 1, 2 or 5 acre plot, the ceiling is very unlikely to matter. It becomes relevant if you or your family already hold large areas of farmland. If that is you, ask your lawyer to add up your family's total holdings before you buy more.
 
 ## Who cannot buy: the FEMA bar on NRIs, OCIs and foreign nationals
 

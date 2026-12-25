@@ -188,7 +188,7 @@ export function MasterPlan() {
               <h3>Tap any plot to see its details</h3>
               <dl className="plan__facts">
                 <div><dt>Available</dt><dd>{counts.plots} plots · {counts.acres} acres</dd></div>
-                <div><dt>Plot sizes</dt><dd>½ acre, 1 acre and 2 acres</dd></div>
+                <div><dt>Plot sizes</dt><dd>1 acre, 2 acres and 5 acres</dd></div>
                 <div><dt>In plots</dt><dd>{planTotals.plotAcres} acres of the 100</dd></div>
                 <div><dt>Blocks</dt><dd>A, B, C, D, each with its own supervisor</dd></div>
               </dl>

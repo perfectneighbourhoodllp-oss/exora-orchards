@@ -35,7 +35,7 @@ Think of it as two transactions that sit side by side.
 
 **Second, a service contract.** You sign a farm management agreement with an operator. The operator plants, irrigates, protects and harvests the crop, sells the produce, keeps the accounts and pays you your share of the profit.
 
-The point of the arrangement is that farming at a commercial standard needs things a single half-acre owner can't easily get: a reliable labour team, bulk inputs, drip irrigation designed for a whole block, a spray calendar and buyers who will take produce in volume. Pooling the farming, while keeping the land titles separate, is what makes a small plot viable.
+The point of the arrangement is that farming at a commercial standard needs things a single small-plot owner can't easily get: a reliable labour team, bulk inputs, drip irrigation designed for a whole block, a spray calendar and buyers who will take produce in volume. Pooling the farming, while keeping the land titles separate, is what makes a small plot viable.
 
 ## How it differs from buying a plot yourself or buying "units"
 
@@ -58,7 +58,7 @@ To make this concrete, here is how it works at Aurchards, a 100-acre pomegranate
 
 ### 1. You buy an identified plot
 
-Plots come in ½, 1 and 2 acre sizes, laid out across four blocks on the [master plan](/contact). You buy directly from the farmer through a registered sale deed in your own name. The title stays with you throughout. Before buying, check the land documents with your own lawyer; our guide on [documents to check before buying agricultural land in AP](/blog/documents-to-check-before-buying-agricultural-land-ap) lists what to ask for.
+Plots come in 1, 2 and 5 acre sizes, laid out on the [master plan](/contact). You buy directly from the farmer through a registered sale deed in your own name. The title stays with you throughout. Before buying, check the land documents with your own lawyer; our guide on [documents to check before buying agricultural land in AP](/blog/documents-to-check-before-buying-agricultural-land-ap) lists what to ask for.
 
 ### 2. You sign a farm management agreement
 

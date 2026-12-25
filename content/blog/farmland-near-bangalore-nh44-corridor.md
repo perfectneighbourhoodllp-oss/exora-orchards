@@ -108,7 +108,7 @@ Aurchards is a 100-acre contiguous site at Penukonda in Sri Sathya Sai district,
 
 **Legal ease.** Andhra Pradesh does not restrict buyers by farmer status. Each buyer purchases an identified plot directly from the farmer through a registered sale deed in their own name. The project is open to resident Indians only.
 
-**Resale.** The plots are ½, 1 and 2 acres inside one managed orchard, with highway access and a known address. After a five-year lock-in, owners can continue, use assisted resale, or use the buy-back option in their agreement. Nobody can promise what the land will be worth then.
+**Resale.** The plots are 1, 2 and 5 acres inside one managed orchard, with highway access and a known address. After a five-year lock-in, owners can continue, use assisted resale, or use the buy-back option in their agreement. Nobody can promise what the land will be worth then.
 
 | Factor | Penukonda: honest view |
 |---|---|

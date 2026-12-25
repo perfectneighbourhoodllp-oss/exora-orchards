@@ -88,7 +88,7 @@ Use this table with any project you are considering. The right-hand column shows
 | Question to ask | Warning sign | How Aurchards handles it |
 |---|---|---|
 | Will I get a registered sale deed in my name? | Certificate, unit or allotment letter | Registered sale deed in your name, bought directly from the farmer |
-| Which survey number is my plot? | "Allotted later" or "share of estate" | Identified ½, 1 or 2 acre plots on a published master plan |
+| Which survey number is my plot? | "Allotted later" or "share of estate" | Identified 1, 2 or 5 acre plots on a published layout |
 | Is any return promised? | Fixed or monthly figure | No. Projected 10–15% farm income from Year 3 (base case), with a severe year possibly paying nothing |
 | How are farming costs charged? | Yearly bill regardless of harvest | Recovered from harvest proceeds; no annual maintenance bill |
 | Will I see audited accounts? | Informal updates only | Audited accounts and quarterly reports |

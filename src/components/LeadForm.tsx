@@ -99,7 +99,6 @@ export function LeadForm({ source = "website", title = "Book a guided site visit
               <option value="" disabled>
                 Choose acreage
               </option>
-              <option>Half acre</option>
               <option>1 acre</option>
               <option>2–3 acres</option>
               <option>5 acres or more</option>

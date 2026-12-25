@@ -7,7 +7,7 @@ import { pageMeta } from "@/content/meta";
 
 export const metadata = pageMeta(
   "Master Plan & Plot Availability",
-  "Explore the Aurchards master plan at Penukonda: half-acre, 1-acre and 2-acre pomegranate plots across four blocks, with the stay cluster, children's learning centre, packhouse and farm ponds.",
+  "Explore the Aurchards master plan at Penukonda: 1, 2 and 5 acre pomegranate plots across four blocks, with the stay cluster, children's learning centre, packhouse and farm ponds.",
   "/master-plan",
 );
 
