@@ -12,7 +12,7 @@ const done = [
   "Saplings planted and tended by our farm team",
 ];
 
-/** Homepage proof: our first managed-farmland project, Exora Farms. */
+/** Homepage proof: our first managed-farmland project (date palm, Palasamudram). */
 export function TrackRecord() {
   return (
     <section className="section section--wine" id="track-record" aria-labelledby="track-title">
@@ -26,9 +26,9 @@ export function TrackRecord() {
 
         <Reveal>
           <span className="eyebrow">Our track record</span>
-          <h2 id="track-title">Delivered before: <em className="accent">Exora Farms</em></h2>
+          <h2 id="track-title">Delivered and executed: <em className="accent">Exora Farms</em></h2>
           <p className="lead">
-            Our first project, Exora Farms, is a date-palm farm we planted and run.
+            Our first project, Exora Farms, is a date-palm farm at Palasamudram that we planted and run.
           </p>
           <dl className="track__stats">
             {stats.map((s) => (

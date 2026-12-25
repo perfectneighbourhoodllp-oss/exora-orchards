@@ -134,7 +134,7 @@ export default function Home() {
           <Reveal className="section-head">
             <span className="eyebrow">Who we are</span>
             <h2 id="team-title">A team that has done this before</h2>
-            <p>The team that built {site.sisterProject.name}, now running Aurchards.</p>
+            <p>We have delivered and executed {site.sisterProject.name} before. Aurchards is our second project.</p>
           </Reveal>
           <Team showLink />
         </div>

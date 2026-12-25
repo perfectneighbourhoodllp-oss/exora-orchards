@@ -13,7 +13,7 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.aurchards.com").replace(/\/$/, ""),
   locale: "en_IN",
   company: "Perfect Neighbourhood LLP",
-  sisterProject: { name: "Exora Farms", detail: "managed date-palm project at Palasamudram, AP, 100% sold out" },
+  sisterProject: { name: "Exora Farms", detail: "a date-palm farm at Palasamudram, AP, 100% sold out" },
 
   contact: {
     phone: "+919379627377",
