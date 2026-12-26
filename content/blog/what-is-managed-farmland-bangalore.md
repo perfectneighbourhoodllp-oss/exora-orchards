@@ -48,7 +48,7 @@ There are three common ways people near Bengaluru try to put money into farmland
 | Who bears farming costs | You, as and when they arise | Usually recovered from harvest, per the agreement | The company, from investor money |
 | Income | Whatever you manage to earn | Share of actual net farm profit | Often a promised fixed return |
 | Main risk | Your time, skill and distance | Crop, price and operator performance | Whether the scheme is lawful and whether the company pays |
-| Exit | Sell the land | Sell the land; resale or buy-back terms in the agreement | Depends entirely on the company |
+| Exit | Sell the land | Sell the land; assisted resale available | Depends entirely on the company |
 
 Buying a plot on your own gives you full control, but most city-based buyers find that an untended plot earns nothing and quickly attracts encroachment or neglect. Units and certificates remove the work but also remove the land, which is the whole reason to own farmland. We cover the warning signs of those schemes in [is managed farmland safe? Red flags to watch for](/blog/is-managed-farmland-safe-red-flags).
 
@@ -78,7 +78,7 @@ In a severe year, the projection shows no payout at all. Pomegranate prices at t
 
 ### 5. Lock-in and exit
 
-There is a 5-year lock-in. After that, owners can continue, use assisted resale, or use the buy-back option on the terms set out in the agreement. Because you own the land, you can also sell it like any other agricultural land, subject to the agreement and local rules.
+There is a 5-year lock-in. After that, owners can continue or use assisted resale. Because you own the land, you can also sell it like any other agricultural land, subject to the agreement and local rules.
 
 ## Who managed farmland suits, and who it doesn't
 
@@ -110,7 +110,7 @@ Whoever you speak to, including us, these questions separate a sound structure f
 5. **Will I get audited accounts and regular reports?** Ask how often, and in what detail.
 6. **What is the water source?** Ask for borewell yields, pump test results and storage plans.
 7. **What is the operator's track record?** Visit an existing project, not just the sales office.
-8. **How do I exit?** Read the lock-in, resale and buy-back terms, and what happens if the operator stops.
+8. **How do I exit?** Read the lock-in and resale terms, and what happens if the operator stops.
 9. **What does the agreement say about termination?** Make sure you can appoint someone else if things go wrong.
 
 Have a lawyer read both the sale deed and the farm management agreement before you sign. For legal and tax questions specific to you, a lawyer or chartered accountant should have the final word.

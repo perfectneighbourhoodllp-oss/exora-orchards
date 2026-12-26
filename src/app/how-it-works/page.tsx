@@ -79,7 +79,7 @@ export default function HowItWorks() {
             <Reveal className="card" delay={160}>
               <div className="usp__value">{site.farm.lockInYears} yrs</div>
               <h3>Lock-in &amp; exit</h3>
-              <p>After five years: continue at 70:30, resell to a third party with our help, or use the buy-back option on the terms in your agreement.</p>
+              <p>After five years: continue at 70:30 or resell to a third party with our help.</p>
             </Reveal>
           </div>
         </div>
