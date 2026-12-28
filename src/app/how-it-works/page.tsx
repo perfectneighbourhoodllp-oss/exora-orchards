@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "How It Works",
-  "Buy agricultural land directly from the farmer in your name, sign a farm management agreement, and receive 70% of pooled farm profit from Year 2. Payments, documents, lock-in and exit explained.",
+  "Buy agricultural land directly from the farmer in your name, sign a farm management agreement, and receive a 70% share of net farm profit from Year 2. Payments, documents, lock-in and exit explained.",
   "/how-it-works",
 );
 
@@ -17,7 +17,7 @@ const steps = [
   { t: "Book", b: "Pay a booking amount and sign the agreement to sell together with the farm management agreement." },
   { t: "Register", b: "The sale deed is registered farmer-to-you. You pay the land price, stamp duty and registration." },
   { t: "Develop", b: "You pay the orchard development and two-year care fee. We fence, dig ponds, lay drip and plant." },
-  { t: "Earn", b: "From Year 2, pooled net profit is shared 70:30 by acreage, with an audited statement every year." },
+  { t: "Earn", b: "From Year 2, net farm profit is shared 70:30, with an audited statement every year." },
 ];
 
 const docs = [
@@ -69,7 +69,7 @@ export default function HowItWorks() {
             <Reveal className="card">
               <div className="usp__value">70 : 30</div>
               <h3>Profit share</h3>
-              <p>70% to landowners, 30% to the operator. Net profit is pooled across the project and shared by acreage, so no one is hurt by a weak patch.</p>
+              <p>70% of net farm profit to landowners, 30% to the operator.</p>
             </Reveal>
             <Reveal className="card" delay={80}>
               <div className="usp__value">2</div>
@@ -95,10 +95,10 @@ export default function HowItWorks() {
           <Reveal className="card">
             <dl className="calc__rows" style={{ margin: 0 }}>
               {[
-                ["Pooled sales proceeds", "All fruit, all grades"],
+                ["Sales proceeds", "All fruit, all grades"],
                 ["less direct farm costs", "Inputs, labour, power, harvest, grading, packing, freight, supervision, insurance"],
                 ["less crop reserve", "5% of sales, capped at one year's fixed cost"],
-                ["= distributable profit", "70% to landowners by acreage · 30% to operator"],
+                ["= distributable profit", "70% to landowners · 30% to operator"],
               ].map(([a, b]) => (
                 <div key={a} style={{ borderColor: "var(--cream-200)", flexDirection: "column", gap: 4 }}>
                   <dt style={{ color: "var(--wine-800)", fontWeight: 800 }}>{a}</dt>

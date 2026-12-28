@@ -33,7 +33,7 @@ export default function About() {
               Managed farmland in India has a mixed history: schemes that sold units instead of land, promised returns the crop could never pay, and disappeared before the first harvest.
             </p>
             <p>
-              We delivered and executed {site.sisterProject.name}, a date-palm farm at Palasamudram, Andhra Pradesh, now 100% sold out, to prove there was a better way: land registered in the buyer's name, one professionally run farm, and income that comes from what the orchard actually grows.
+              We delivered and executed {site.sisterProject.name}, a date-palm farm at Palasamudram, Andhra Pradesh, now 100% sold out, to prove there was a better way: land registered in the buyer's name, one professionally run farm, and income that comes from what the farm actually grows.
             </p>
             <p>
               Aurchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.

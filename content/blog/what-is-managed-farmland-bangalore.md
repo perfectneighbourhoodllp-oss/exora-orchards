@@ -35,7 +35,7 @@ Think of it as two transactions that sit side by side.
 
 **Second, a service contract.** You sign a farm management agreement with an operator. The operator plants, irrigates, protects and harvests the crop, sells the produce, keeps the accounts and pays you your share of the profit.
 
-The point of the arrangement is that farming at a commercial standard needs things a single small-plot owner can't easily get: a reliable labour team, bulk inputs, drip irrigation designed for a whole block, a spray calendar and buyers who will take produce in volume. Pooling the farming, while keeping the land titles separate, is what makes a small plot viable.
+The point of the arrangement is that farming at a commercial standard needs things a single small-plot owner can't easily get: a reliable labour team, bulk inputs, drip irrigation designed for a whole block, a spray calendar and buyers who will take produce in volume. Professional farming at scale, while each plot and title stays separate, is what makes a small plot viable.
 
 ## How it differs from buying a plot yourself or buying "units"
 
@@ -62,7 +62,7 @@ Plots come in 1, 2 and 5 acre sizes, laid out on the [master plan](/contact). Yo
 
 ### 2. You sign a farm management agreement
 
-Perfect Neighbourhood LLP, the operator, develops and farms every plot as one orchard. All plots are planted with certified disease-free tissue-culture Bhagwa pomegranate, about 300 plants per acre on drip fertigation. The plots stay fully under orchard during the agreement, so there is no private construction on them. A shared stay cluster, pool and cricket turf sit on a separate common parcel.
+Perfect Neighbourhood LLP, the operator, develops and farms every plot to the same standard. All plots are planted with certified disease-free tissue-culture Bhagwa pomegranate, about 300 plants per acre on drip fertigation. The plots stay fully under orchard during the agreement, so there is no private construction on them. A shared stay cluster, pool and cricket turf sit on a separate common parcel.
 
 ### 3. Costs come out of the harvest, not your pocket
 
@@ -70,7 +70,7 @@ There is no annual maintenance bill sent to owners. Farming costs are recovered 
 
 ### 4. Net profit is split 70:30
 
-Whatever is left after costs and the reserve is pooled across the orchard and shared 70% to landowners (in proportion to acreage) and 30% to the operator, starting from Year 2. Pomegranate takes time: first harvest is expected in Year 2 and full bearing from Year 4.
+Whatever is left after costs and the reserve is shared 70% to landowners and 30% to the operator, starting from Year 2. Pomegranate takes time: first harvest is expected in Year 2 and full bearing from Year 4.
 
 In the base case, the landowner's share works out to a projected 10–15% a year from Year 3. Harvest income starts in Year 2, with a smaller first crop. These are **projections**, and a severe year can pay less or nothing.
 

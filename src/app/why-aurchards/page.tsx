@@ -48,7 +48,7 @@ export default function WhyExora() {
               <h3>Aurchards</h3>
               <ul>
                 <li>A specific, surveyed plot registered in your name</li>
-                <li>Income is a 70% share of what the orchard actually earns</li>
+                <li>Income is a 70% share of actual net farm profit</li>
                 <li>A harvest every year from Year {site.farm.firstHarvestYear}</li>
                 <li>Farm costs recovered from harvest proceeds, never billed</li>
                 <li>Quarterly reports, audited accounts and open site visits</li>
@@ -93,7 +93,7 @@ export default function WhyExora() {
           <Reveal className="card card--wine mt-3">
             <h3>No assured returns. On purpose.</h3>
             <p>
-              We do not promise a fixed percentage. Your income is a share of what the orchard actually earns. That is how honest farming works, and it keeps Aurchards a farm service rather than an investment scheme.
+              We do not promise a fixed percentage. Your income is a share of actual net farm profit. That is how honest farming works, and it keeps Aurchards a farm service rather than an investment scheme.
             </p>
           </Reveal>
         </div>
