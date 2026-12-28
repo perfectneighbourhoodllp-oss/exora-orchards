@@ -1,6 +1,6 @@
 ---
 title: "Pomegranate Bacterial Blight Control: An Integrated Guide"
-description: "Pomegranate bacterial blight control explained: oily spot symptoms, spread, ICAR-NRCP integrated management and wilt, plus what to ask any orchard operator."
+description: "Pomegranate bacterial blight control explained: oily spot symptoms, spread, ICAR-NRCP integrated management and wilt, plus what to ask any orchard developer."
 date: "2026-10-02"
 category: "Pomegranate"
 keywords: ["pomegranate bacterial blight control", "oily spot disease pomegranate", "Xanthomonas axonopodis pv. punicae", "how to prevent bacterial blight in pomegranate orchard"]
@@ -114,7 +114,7 @@ If you are considering managed farmland or any pomegranate project, blight is th
 - Which bahar will the orchard run, and why?
 - Is there a written spray and sanitation calendar, and whose guidance is it based on?
 - Who scouts the orchard, and how often?
-- What happened to yields in the last wet year, at this site or the operator's other projects?
+- What happened to yields in the last wet year, at this site or the developer's other projects?
 
 Vague answers are a warning sign. Our [checklist of managed farmland red flags](/blog/is-managed-farmland-safe-red-flags) covers other questions worth asking.
 

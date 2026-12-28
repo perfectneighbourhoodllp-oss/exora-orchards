@@ -102,7 +102,7 @@ Importing countries set maximum residue limits (MRLs) for pesticides. Under [APE
 
 | Requirement | Who handles it | When |
 |---|---|---|
-| Disease-free planting material | Grower / orchard operator | At planting |
+| Disease-free planting material | Grower / orchard developer | At planting |
 | AnarNet farm and plot registration | Grower, verified by district horticulture officer | Each season, at pruning |
 | Spray and fertiliser records | Grower | Throughout the crop |
 | Fruit bagging (where suitable) | Grower | After fruit reaches about lemon size |

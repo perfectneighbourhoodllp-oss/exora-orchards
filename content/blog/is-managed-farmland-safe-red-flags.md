@@ -9,9 +9,9 @@ cover: "/images/pom/pair-dark.jpg"
 coverAlt: "Two ripe red pomegranates against a dark background"
 faqs:
   - q: "Is managed farmland regulated by SEBI?"
-    a: "A properly structured managed farmland project, where you buy registered land in your own name and separately hire a farm operator, is generally treated as a land purchase plus a service contract rather than a SEBI-registered scheme. If the arrangement instead pools investors' money for returns without giving them identified land, it may fall within SEBI's collective investment scheme rules. Take legal advice on any specific offer."
+    a: "A properly structured managed farmland project, where you buy registered land in your own name and separately hire a farm developer, is generally treated as a land purchase plus a service contract rather than a SEBI-registered scheme. If the arrangement instead pools investors' money for returns without giving them identified land, it may fall within SEBI's collective investment scheme rules. Take legal advice on any specific offer."
   - q: "Is a promised 12% or 15% yearly return from farmland realistic?"
-    a: "Farm income depends on yield and market price, both of which change every season. No honest operator can promise a fixed yearly figure from a crop. A projection with conservative and bad-year scenarios is reasonable; a promise is a warning sign."
+    a: "Farm income depends on yield and market price, both of which change every season. No honest developer can promise a fixed yearly figure from a crop. A projection with conservative and bad-year scenarios is reasonable; a promise is a warning sign."
   - q: "How do I check that the land is really mine?"
     a: "Ask for the registered sale deed in your name, the land records showing the survey number and your name, and an encumbrance certificate. Get a lawyer to check the title chain before you pay."
   - q: "Can managed farmland lose money?"
@@ -26,13 +26,13 @@ Is managed farmland safe? It can be a sound way to own productive land, but only
 - Any promise of fixed, assured or monthly returns from a crop is a red flag. Farm income varies by season.
 - Schemes that pool investors' money for returns without giving them land may fall under SEBI's collective investment scheme rules.
 - Ask for audited accounts, water data, title documents and clear exit terms before paying anything.
-- Even a well-structured project carries farming, price and operator risk. Nothing here is risk-free.
+- Even a well-structured project carries farming, price and developer risk. Nothing here is risk-free.
 
 ## What a legitimate managed farmland structure looks like
 
-A sound structure has two separate parts. First, you buy agricultural land directly from its owner, and the sale deed is registered in your name for a specific survey number. Second, you sign a farm management agreement with an operator who farms the land and shares the actual profit with you.
+A sound structure has two separate parts. First, you buy agricultural land directly from its owner, and the sale deed is registered in your name for a specific survey number. Second, you sign a farm management agreement with a developer who farms the land and shares the actual profit with you.
 
-That separation matters. If the operator fails, the land is still legally yours. You are not depending on a company's promise to repay you; you are depending on a crop, which can be good or bad, on land you own. Our explainer on [what managed farmland is](/blog/what-is-managed-farmland-bangalore) walks through this in detail.
+That separation matters. If the developer fails, the land is still legally yours. You are not depending on a company's promise to repay you; you are depending on a crop, which can be good or bad, on land you own. Our explainer on [what managed farmland is](/blog/what-is-managed-farmland-bangalore) walks through this in detail.
 
 ## Red flags that should stop you
 
@@ -50,11 +50,11 @@ If nobody can show you your survey number and walk you to your boundary stones, 
 
 ### Annual fees chased from owners
 
-Some projects send owners a yearly maintenance bill whether or not the farm earns anything. That turns your land into a recurring expense and gives the operator little reason to farm well. Ask exactly how costs are charged.
+Some projects send owners a yearly maintenance bill whether or not the farm earns anything. That turns your land into a recurring expense and gives the developer little reason to farm well. Ask exactly how costs are charged.
 
 ### No audited accounts
 
-If the operator will not share audited farm accounts, you cannot check that your share was worked out honestly. Vague WhatsApp updates are not accounts.
+If the developer will not share audited farm accounts, you cannot check that your share was worked out honestly. Vague WhatsApp updates are not accounts.
 
 ### Unclear title
 
@@ -92,12 +92,12 @@ Use this table with any project you are considering. The right-hand column shows
 | Is any return promised? | Fixed or monthly figure | No. Projected 10–15% farm income from Year 3 (base case), with a severe year possibly paying nothing |
 | How are farming costs charged? | Yearly bill regardless of harvest | Recovered from harvest proceeds; no annual maintenance bill |
 | Will I see audited accounts? | Informal updates only | Audited accounts and quarterly reports |
-| How is profit split? | Unclear or discretionary | Net farm profit shared 70% to landowners, 30% to operator, from Year 2 |
+| How is profit split? | Unclear or discretionary | Net farm profit shared 70% to landowners, 30% to developer, from Year 2 |
 | Is there a reserve for bad years? | None | 5% of sales to a crop reserve |
 | What is the water source? | "Plenty of water" with no data | Hydro-geological survey and pump tests before purchase, lined farm ponds, recharge |
 | Who can buy? | Open to NRIs | Resident Indians only |
 | How do I exit? | No clear terms | 5-year lock-in, then continue or assisted resale |
-| What if the operator fails? | Land held by company | Title stays with you throughout |
+| What if the developer fails? | Land held by company | Title stays with you throughout |
 
 The details of the agreement and documents are on [how it works](/faq#land). Do read them with your lawyer.
 
@@ -109,12 +109,12 @@ A clean structure protects your ownership. It does not protect your income. With
 - **Wilt**, a soil-borne disease
 - **Water shortage**, since the region is semi-arid with around 550–600 mm of rain a year
 - **Price crashes** at the mandi
-- **Operator risk**, if the farm team does a poor job
+- **Developer risk**, if the farm team does a poor job
 
 Aurchards uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Aurchards](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
 
 ## Conclusion
 
-So, is managed farmland safe? It is as safe as its structure and its operator. Insist on a registered sale deed for an identified plot, a clear farm agreement, audited accounts and no promised returns, and walk away from units, certificates and pressure. Then accept that farming income will vary, and only invest money you can leave alone for years.
+So, is managed farmland safe? It is as safe as its structure and its developer. Insist on a registered sale deed for an identified plot, a clear farm agreement, audited accounts and no promised returns, and walk away from units, certificates and pressure. Then accept that farming income will vary, and only invest money you can leave alone for years.
 
 If you would like to check all of this for yourself, [book a site visit](/contact), see the land and the papers, and take your time.

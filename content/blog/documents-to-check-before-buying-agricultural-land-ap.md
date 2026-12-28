@@ -117,7 +117,7 @@ This does not replace your own review. As a buyer, you should still receive:
 - The draft sale deed, so your lawyer can review it before registration
 - After registration, the registered sale deed in your own name and mutation into your name
 
-We encourage every buyer to have an independent lawyer review these papers. Our [why Aurchards page](/faq#water-risk) is open about the risks that paperwork cannot remove, such as crop and operator risk.
+We encourage every buyer to have an independent lawyer review these papers. Our [why Aurchards page](/faq#water-risk) is open about the risks that paperwork cannot remove, such as crop and developer risk.
 
 ## Conclusion
 

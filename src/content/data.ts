@@ -103,7 +103,7 @@ export const risks = [
     manage: "Fruit bagging, crop covers, steady irrigation, weather-based crop insurance where notified.",
   },
   {
-    risk: "Operator risk",
+    risk: "Developer risk",
     means: "Your income depends on how well the farm is run.",
     manage: "Quarterly reports, audited farm accounts, open site visits, crop reserve fund, and the title always stays with you.",
   },

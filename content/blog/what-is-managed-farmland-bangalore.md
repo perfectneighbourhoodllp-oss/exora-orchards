@@ -11,17 +11,17 @@ faqs:
     a: "In a genuine managed farmland project, yes. You buy an identified piece of agricultural land and it is registered in your own name at the sub-registrar's office. If a provider offers only a certificate, unit or allotment letter, you are not buying land."
   - q: "Can I visit my plot or stay there?"
     a: "Usually you can visit any time, since the land is yours. Whether you can build or stay depends on the agreement. At Aurchards the plots stay fully under orchard during the agreement, and owners use a shared stay cluster on a common parcel instead."
-  - q: "What happens to my plot if the operator stops working?"
-    a: "The land remains in your name because the title was never transferred to the operator. You would need to find another farm manager or farm it yourself, which is why the operator's track record and the termination terms in the agreement matter."
+  - q: "What happens to my plot if the developer stops working?"
+    a: "The land remains in your name because the title was never transferred to the developer. You would need to find another farm manager or farm it yourself, which is why the developer's track record and the termination terms in the agreement matter."
   - q: "Can NRIs buy managed farmland near Bangalore?"
     a: "Generally no. FEMA rules bar NRIs and OCIs from buying agricultural land in India, so a legitimate managed farmland project should only sell to resident Indians. Confirm your own case with a lawyer."
 ---
 
-Managed farmland is agricultural land that you buy and own in your own name, while a professional operator farms it for you under a written agreement and shares the farm's profit with you. Most managed farmland near Bangalore sits 1.5 to 3 hours from the city, so owners can visit without having to live there or run the farm themselves.
+Managed farmland is agricultural land that you buy and own in your own name, while a professional developer farms it for you under a written agreement and shares the farm's profit with you. Most managed farmland near Bangalore sits 1.5 to 3 hours from the city, so owners can visit without having to live there or run the farm themselves.
 
 ## Key takeaways
 
-- You own a specific, surveyed piece of land through a registered sale deed. The operator does not own it.
+- You own a specific, surveyed piece of land through a registered sale deed. The developer does not own it.
 - A separate farm management agreement covers who farms it, who pays costs and how profit is split.
 - This is different from plantation "units" or certificates, where you own no identified land.
 - Farm income depends on yield and price. Any income figure is a projection, and a bad year can pay nothing.
@@ -33,7 +33,7 @@ Think of it as two transactions that sit side by side.
 
 **First, a land purchase.** You buy agricultural land directly from the farmer who owns it. The sale deed is registered in your name, the land records are updated, and the plot has a survey number and fixed boundaries you can walk.
 
-**Second, a service contract.** You sign a farm management agreement with an operator. The operator plants, irrigates, protects and harvests the crop, sells the produce, keeps the accounts and pays you your share of the profit.
+**Second, a service contract.** You sign a farm management agreement with a developer. The developer plants, irrigates, protects and harvests the crop, sells the produce, keeps the accounts and pays you your share of the profit.
 
 The point of the arrangement is that farming at a commercial standard needs things a single small-plot owner can't easily get: a reliable labour team, bulk inputs, drip irrigation designed for a whole block, a spray calendar and buyers who will take produce in volume. Professional farming at scale, while each plot and title stays separate, is what makes a small plot viable.
 
@@ -44,10 +44,10 @@ There are three common ways people near Bengaluru try to put money into farmland
 | | Buy a farm plot yourself | Managed farmland | Plantation "units" or certificates |
 |---|---|---|---|
 | What you own | Identified land in your name | Identified land in your name | Usually no identified land; a unit, share or certificate |
-| Who farms it | You, or a caretaker you hire | Operator under a written agreement | The company |
+| Who farms it | You, or a caretaker you hire | Developer under a written agreement | The company |
 | Who bears farming costs | You, as and when they arise | Usually recovered from harvest, per the agreement | The company, from investor money |
 | Income | Whatever you manage to earn | Share of actual net farm profit | Often a promised fixed return |
-| Main risk | Your time, skill and distance | Crop, price and operator performance | Whether the scheme is lawful and whether the company pays |
+| Main risk | Your time, skill and distance | Crop, price and developer performance | Whether the scheme is lawful and whether the company pays |
 | Exit | Sell the land | Sell the land; assisted resale available | Depends entirely on the company |
 
 Buying a plot on your own gives you full control, but most city-based buyers find that an untended plot earns nothing and quickly attracts encroachment or neglect. Units and certificates remove the work but also remove the land, which is the whole reason to own farmland. We cover the warning signs of those schemes in [is managed farmland safe? Red flags to watch for](/blog/is-managed-farmland-safe-red-flags).
@@ -62,7 +62,7 @@ Plots come in 1, 2 and 5 acre sizes, laid out on the [master plan](/contact). Yo
 
 ### 2. You sign a farm management agreement
 
-Perfect Neighbourhood LLP, the operator, develops and farms every plot to the same standard. All plots are planted with certified disease-free tissue-culture Bhagwa pomegranate, about 300 plants per acre on drip fertigation. The plots stay fully under orchard during the agreement, so there is no private construction on them. A shared stay cluster, pool and cricket turf sit on a separate common parcel.
+Perfect Neighbourhood LLP, the developer, plants and farms every plot to the same standard. All plots are planted with certified disease-free tissue-culture Bhagwa pomegranate, about 300 plants per acre on drip fertigation. The plots stay fully under orchard during the agreement, so there is no private construction on them. A shared stay cluster, pool and cricket turf sit on a separate common parcel.
 
 ### 3. Costs come out of the harvest, not your pocket
 
@@ -70,7 +70,7 @@ There is no annual maintenance bill sent to owners. Farming costs are recovered 
 
 ### 4. Net profit is split 70:30
 
-Whatever is left after costs and the reserve is shared 70% to landowners and 30% to the operator, starting from Year 2. Pomegranate takes time: first harvest is expected in Year 2 and full bearing from Year 4.
+Whatever is left after costs and the reserve is shared 70% to landowners and 30% to the developer, starting from Year 2. Pomegranate takes time: first harvest is expected in Year 2 and full bearing from Year 4.
 
 In the base case, the landowner's share works out to a projected 10–15% a year from Year 3. Harvest income starts in Year 2, with a smaller first crop. These are **projections**, and a severe year can pay less or nothing.
 
@@ -109,8 +109,8 @@ Whoever you speak to, including us, these questions separate a sound structure f
 4. **How are costs charged?** From harvest, or as a yearly bill? What happens in a year with no harvest?
 5. **Will I get audited accounts and regular reports?** Ask how often, and in what detail.
 6. **What is the water source?** Ask for borewell yields, pump test results and storage plans.
-7. **What is the operator's track record?** Visit an existing project, not just the sales office.
-8. **How do I exit?** Read the lock-in and resale terms, and what happens if the operator stops.
+7. **What is the developer's track record?** Visit an existing project, not just the sales office.
+8. **How do I exit?** Read the lock-in and resale terms, and what happens if the developer stops.
 9. **What does the agreement say about termination?** Make sure you can appoint someone else if things go wrong.
 
 Have a lawyer read both the sale deed and the farm management agreement before you sign. For legal and tax questions specific to you, a lawyer or chartered accountant should have the final word.

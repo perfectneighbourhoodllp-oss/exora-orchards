@@ -105,7 +105,7 @@ Many buyers purchase with a spouse, sibling or friend. In AP, joint ownership on
 - **Agree in writing** how a sale, exit or inheritance will work if one co-owner wants out.
 - **Each co-owner must be a resident Indian.** The FEMA bar applies to each person individually.
 
-In managed farmland, each buyer usually buys an identified plot with its own survey sub-division, rather than an undivided share in a large parcel. That is how [Aurchards works](/faq#returns): you buy an identified plot directly from the farmer through a registered sale deed in your own name, then sign a separate farm management agreement. The title stays with you. The risks of this model, including operator risk, are set out on our [why Aurchards page](/faq#water-risk).
+In managed farmland, each buyer usually buys an identified plot with its own survey sub-division, rather than an undivided share in a large parcel. That is how [Aurchards works](/faq#returns): you buy an identified plot directly from the farmer through a registered sale deed in your own name, then sign a separate farm management agreement. The title stays with you. The risks of this model, including developer risk, are set out on our [why Aurchards page](/faq#water-risk).
 
 ## What a lawyer should check before you pay
 

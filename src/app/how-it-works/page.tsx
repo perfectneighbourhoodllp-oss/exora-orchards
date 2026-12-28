@@ -69,7 +69,7 @@ export default function HowItWorks() {
             <Reveal className="card">
               <div className="usp__value">70 : 30</div>
               <h3>Profit share</h3>
-              <p>70% of net farm profit to landowners, 30% to the operator.</p>
+              <p>70% of net farm profit to landowners, 30% to the developer.</p>
             </Reveal>
             <Reveal className="card" delay={80}>
               <div className="usp__value">2</div>
@@ -90,7 +90,7 @@ export default function HowItWorks() {
           <Reveal>
             <span className="eyebrow">Definition of profit</span>
             <h2 id="profit-title">Exactly how your share is calculated</h2>
-            <p className="lead">No hidden head-office charges. Marketing, sales and overheads are borne by the operator, never the farm.</p>
+            <p className="lead">No hidden head-office charges. Marketing, sales and overheads are borne by the developer, never the farm.</p>
           </Reveal>
           <Reveal className="card">
             <dl className="calc__rows" style={{ margin: 0 }}>
@@ -98,7 +98,7 @@ export default function HowItWorks() {
                 ["Sales proceeds", "All fruit, all grades"],
                 ["less direct farm costs", "Inputs, labour, power, harvest, grading, packing, freight, supervision, insurance"],
                 ["less crop reserve", "5% of sales, capped at one year's fixed cost"],
-                ["= distributable profit", "70% to landowners · 30% to operator"],
+                ["= distributable profit", "70% to landowners · 30% to developer"],
               ].map(([a, b]) => (
                 <div key={a} style={{ borderColor: "var(--cream-200)", flexDirection: "column", gap: 4 }}>
                   <dt style={{ color: "var(--wine-800)", fontWeight: 800 }}>{a}</dt>
