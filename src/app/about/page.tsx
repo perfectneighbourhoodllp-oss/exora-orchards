@@ -26,17 +26,17 @@ export default function About() {
         <div className="container split" style={{ alignItems: "start" }}>
           <Reveal>
             <span className="eyebrow">Our story</span>
-            <h2 id="story-title">Farmland people can trust again</h2>
+            <h2 id="story-title">Farmland you can see, own and grow</h2>
           </Reveal>
           <Reveal>
             <p className="lead">
-              Managed farmland in India has a mixed history: schemes that sold units instead of land, promised returns the crop could never pay, and disappeared before the first harvest.
+              Owning farmland should be simple: land in your name, a farm that is run well, and a harvest you can walk through.
             </p>
             <p>
-              We started Aurchards to prove there is a better way: land registered in the buyer's name, a professionally run farm, and income that comes from what the farm actually grows.
+              That is what Aurchards is built on: land registered in the buyer's name, a professionally run farm, and income that comes from what the farm actually grows.
             </p>
             <p>
-              We chose pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
+              We chose pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because we believe transparency is the premium.
             </p>
           </Reveal>
         </div>
