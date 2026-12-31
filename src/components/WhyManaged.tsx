@@ -12,7 +12,7 @@ const slides: Slide[] = [
   { title: "Land that can appreciate", body: "On the NH-44 corridor near the Kia industrial cluster, where roads and industry keep growing.", img: "/images/why/nh44-corridor.jpg", alt: "A four-lane highway curving past an industrial park and farmland near Penukonda", pos: "50% 50%" },
   { title: "Tax benefits on farm income*", body: "Qualifying agricultural income is exempt from income tax. Confirm your own position with a tax adviser.", img: "/images/pom/cut-dark.jpg", alt: "Halved Bhagwa pomegranates showing deep red arils" },
   { title: "The eco-village stay", body: "A 3-acre eco-village inside the estate, with cottages, a café, ponds and a farm dairy: slow weekends among your own trees.", img: "/images/eco-village.jpg", alt: "The eco-village with stays, a café, pool and farm dairy among the orchard", pos: "45% 50%" },
-  { title: "Full transparency", body: "Your acre details, your farmer's name, and regular plantation photos and videos on our app.", img: "/images/exora-farms/pipeline.jpg", alt: "Drip-irrigation mains being laid at Exora Farms", tag: "Our work at Exora Farms" },
+  { title: "Full transparency", body: "Your acre details, your farmer's name, and regular plantation photos and videos on our app.", img: "/images/exora-farms/pipeline.jpg", alt: "Drip-irrigation mains being laid across farmland" },
   { title: "A real asset you can see", body: "Soil, water and about 300 trees an acre that you can walk through, not a number on a screen.", img: "/images/orchard/orchard-2.jpg", alt: "A full Bhagwa pomegranate tree in the orchard" },
 ];
 

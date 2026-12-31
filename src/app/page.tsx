@@ -11,7 +11,6 @@ import { Amenities } from "@/components/Amenities";
 import { FarmGallery } from "@/components/FarmGallery";
 import { Glance } from "@/components/Glance";
 import { SalesChannels } from "@/components/SalesChannels";
-import { TrackRecord } from "@/components/TrackRecord";
 import { WhyManaged } from "@/components/WhyManaged";
 import { LeadForm } from "@/components/LeadForm";
 import { HeroForm } from "@/components/HeroForm";
@@ -65,7 +64,7 @@ export default function Home() {
             <div className="hero__stat"><strong>Year {site.farm.firstHarvestYear}</strong><span className="hero__stat-long">first harvest, every year after</span><span className="hero__stat-short">First harvest</span></div>
             <div className="hero__stat hero__stat--tax"><strong>Tax benefits*</strong><span className="hero__stat-long">qualifying agricultural income</span><span className="hero__stat-short">Agri income</span></div>
           </div>
-          <p className="hero__tax-note">* <span className="m-hide">Qualifying agricultural income is exempt from income tax. It may affect the tax rate on your other income. </span><span className="hero__tax-short">On qualifying agricultural income; it may affect the rate on other income. </span><Link href="/faq#returns">Tax details</Link>.</p>
+          <p className="hero__tax-note">* <span className="m-hide">Qualifying agricultural income is exempt from income tax. It may affect the tax rate on your other income. </span><span className="hero__tax-short">On qualifying agricultural income; it may affect the rate on other income. </span><Link href="/#faq">Tax details</Link>.</p>
         </div>
       </section>
 
@@ -77,9 +76,6 @@ export default function Home() {
 
       {/* 4 · At a glance */}
       <Glance />
-
-      {/* 6 · Track record */}
-      <TrackRecord />
 
       {/* 7 · Sales channels */}
       <SalesChannels />
@@ -133,22 +129,20 @@ export default function Home() {
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">Who we are</span>
-            <h2 id="team-title">A team that has done this before</h2>
-            <p>We have delivered and executed {site.sisterProject.name} before. Aurchards is our second project.</p>
+            <h2 id="team-title">The people behind Aurchards</h2>
           </Reveal>
           <Team showLink />
         </div>
       </section>
 
       {/* 12 · FAQ preview */}
-      <section className="section section--cream" aria-labelledby="faq-title">
+      <section className="section section--cream" id="faq" aria-labelledby="faq-title">
         <div className="container split" style={{ alignItems: "start" }}>
           <Reveal>
             <span className="eyebrow">Straight answers</span>
             <h2 id="faq-title">Questions owners ask first</h2>
-            <p className="lead">On title, income, tax, water and exit. Fifty-plus answers, written plainly.</p>
+            <p className="lead">On title, income, tax and exit, written plainly.</p>
             <div className="btn-row mt-2">
-              <Link href="/faq" className="btn btn--ghost">Read all FAQs</Link>
               <a href={waHref("Hi, I have a question about Aurchards.")} className="btn" target="_blank" rel="noopener noreferrer"><IconWhatsApp /> Ask on WhatsApp</a>
             </div>
           </Reveal>

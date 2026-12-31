@@ -13,7 +13,6 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.aurchards.com").replace(/\/$/, ""),
   locale: "en_IN",
   company: "Perfect Neighbourhood LLP",
-  sisterProject: { name: "Exora Farms", detail: "a date-palm farm at Palasamudram, AP, 100% sold out" },
 
   contact: {
     phone: "+919379627377",
@@ -51,7 +50,7 @@ export const site = {
    */
   claims: {
     incomeRange: "10–15%",
-    incomeLabel: "Projected annual farm income from Year 3",
+    incomeLabel: "Projected annual crop revenue from Year 3",
     // 1.53 L base-case owner income ÷ all-in price → 15% at ₹10.2 L, 10% at ₹15.3 L
     founderCredential: "IIM-alumnus leadership",
     pomegranateExperienceYears: 15,
@@ -141,7 +140,6 @@ export const site = {
 export const nav = [
   { href: "/pomegranate", label: "Why pomegranate" },
   { href: "/location", label: "Location" },
-  { href: "/faq", label: "FAQs" },
   { href: "/about", label: "About" },
 ] as const;
 

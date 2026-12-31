@@ -16,7 +16,7 @@ export function Footer() {
             <p style={{ maxWidth: 360 }}>
               Registered pomegranate farmland at Penukonda, managed end to end. {site.tagline}
             </p>
-            <p>A venture of {site.company}. We have delivered and executed {site.sisterProject.name} before.</p>
+            <p>A venture of {site.company}.</p>
           </div>
           <div>
             <h2>Explore</h2>
@@ -30,8 +30,8 @@ export function Footer() {
           <div>
             <h2>Investors</h2>
             <ul>
-              <li><Link href="/faq#land">Documents you receive</Link></li>
-              <li><Link href="/faq#water-risk">Risks, stated plainly</Link></li>
+              <li><Link href="/#faq">Documents you receive</Link></li>
+              <li><Link href="/disclaimer">Risks, stated plainly</Link></li>
               <li><Link href="/contact">Book a site visit</Link></li>
             </ul>
           </div>

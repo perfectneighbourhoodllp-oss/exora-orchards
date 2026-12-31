@@ -6,7 +6,6 @@ const routes: { path: string; priority: number; freq: MetadataRoute.Sitemap[numb
   { path: "/", priority: 1, freq: "weekly" },
   { path: "/pomegranate", priority: 0.8, freq: "monthly" },
   { path: "/location", priority: 0.8, freq: "monthly" },
-  { path: "/faq", priority: 0.8, freq: "monthly" },
   { path: "/blog", priority: 0.8, freq: "weekly" },
   { path: "/about", priority: 0.7, freq: "monthly" },
   { path: "/contact", priority: 0.8, freq: "yearly" },

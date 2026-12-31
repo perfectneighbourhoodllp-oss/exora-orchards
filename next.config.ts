@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
       // Old address of the "Why Aurchards" page, kept so existing links still work.
       { source: "/why-exora", destination: "/why-aurchards", permanent: true },
       { source: "/why-exora/:path*", destination: "/why-aurchards", permanent: true },
-      ...["/why-aurchards", "/how-it-works", "/master-plan"].flatMap((p) => [
+      ...["/why-aurchards", "/how-it-works", "/master-plan", "/faq"].flatMap((p) => [
         { source: p, destination: "/", permanent: false },
         { source: `${p}/:path*`, destination: "/", permanent: false },
       ]),

@@ -104,7 +104,7 @@ Aurchards is designed around these risks. The site at Penukonda is semi-arid, wi
 - Daily scouting, so infected parts are removed early
 - Fruit bagging to protect fruit quality
 
-None of this makes an orchard immune. A freak wet spell can still cause losses, and our projections allow for a severe year that pays nothing. We cover these risks openly on [why Aurchards](/faq#water-risk), and the [pomegranate page](/pomegranate) has more on the crop.
+None of this makes an orchard immune. A freak wet spell can still cause losses, and our projections allow for a severe year that pays nothing. We cover these risks openly on [our disclaimer](/disclaimer), and the [pomegranate page](/pomegranate) has more on the crop.
 
 ## Why investors should ask any provider about blight
 

@@ -107,7 +107,7 @@ Confirm the land touches a public road, or that there is a recorded or written r
 
 ## What Aurchards' team does, and what you still receive
 
-At Aurchards we run these checks before land is offered to buyers. Our team commissions a title search on the farmer's link documents, a boundary survey of each plot, and a hydro-geological survey with pump tests before purchase. The full process is on our [how it works](/faq#land) page.
+At Aurchards we run these checks before land is offered to buyers. Our team commissions a title search on the farmer's link documents, a boundary survey of each plot, and a hydro-geological survey with pump tests before purchase. The full process is covered in [our FAQs](/#faq).
 
 This does not replace your own review. As a buyer, you should still receive:
 
@@ -117,7 +117,7 @@ This does not replace your own review. As a buyer, you should still receive:
 - The draft sale deed, so your lawyer can review it before registration
 - After registration, the registered sale deed in your own name and mutation into your name
 
-We encourage every buyer to have an independent lawyer review these papers. Our [why Aurchards page](/faq#water-risk) is open about the risks that paperwork cannot remove, such as crop and developer risk.
+We encourage every buyer to have an independent lawyer review these papers. Our [disclaimer page](/disclaimer) is open about the risks that paperwork cannot remove, such as crop and developer risk.
 
 ## Conclusion
 

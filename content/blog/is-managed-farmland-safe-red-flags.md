@@ -99,7 +99,7 @@ Use this table with any project you are considering. The right-hand column shows
 | How do I exit? | No clear terms | 5-year lock-in, then continue or assisted resale |
 | What if the developer fails? | Land held by company | Title stays with you throughout |
 
-The details of the agreement and documents are on [how it works](/faq#land). Do read them with your lawyer.
+The details of the agreement and documents are on [our FAQs](/#faq). Do read them with your lawyer.
 
 ## The risks that remain even with a sound structure
 
@@ -111,7 +111,7 @@ A clean structure protects your ownership. It does not protect your income. With
 - **Price crashes** at the mandi
 - **Developer risk**, if the farm team does a poor job
 
-Aurchards uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [why Aurchards](/faq#water-risk), and explain the profit-sharing structure on [how it works](/faq#returns).
+Aurchards uses clean tissue-culture plants, wide spacing, Bahar timing planned around rainfall and blight risk, an ICAR-NRCP-based spray and sanitation calendar, daily scouting and fruit bagging to reduce these risks. Reduce is the honest word; none of it removes them. We set out the risks plainly on [our disclaimer](/disclaimer), and explain the profit-sharing structure on [our FAQs](/#faq).
 
 ## Conclusion
 

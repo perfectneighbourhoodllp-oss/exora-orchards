@@ -74,7 +74,7 @@ Whatever is left after costs and the reserve is shared 70% to landowners and 30%
 
 In the base case, the landowner's share works out to a projected 10–15% a year from Year 3. Harvest income starts in Year 2, with a smaller first crop. These are **projections**, and a severe year can pay less or nothing.
 
-In a severe year, the projection shows no payout at all. Pomegranate prices at the mandi swing widely, and disease or water shortage can cut yields sharply. The full process, profit-sharing structure and documents are laid out on [how it works](/faq#returns).
+In a severe year, the projection shows no payout at all. Pomegranate prices at the mandi swing widely, and disease or water shortage can cut yields sharply. The full process, profit-sharing structure and documents are laid out on [our FAQs](/#faq).
 
 ### 5. Lock-in and exit
 

@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "About Us",
-  "Aurchards is the second managed-farmland project from Perfect Neighbourhood LLP, after Exora Farms, which we delivered and executed, 100% sold out. Meet our leadership and microbiologist.",
+  "Aurchards is a pomegranate farmland project from Perfect Neighbourhood LLP at Penukonda. Meet our leadership and microbiologist.",
   "/about",
 );
 
@@ -16,8 +16,8 @@ export default function About() {
     <>
       <PageHero
         eyebrow="About us"
-        title={<>A team that has <em>done this before</em></>}
-        lead={`Aurchards is the second managed-farmland project from ${site.company}. We have delivered and executed ${site.sisterProject.name} before, and it is 100% sold out.`}
+        title={<>The people behind <em>Aurchards</em></>}
+        lead={`Aurchards is a pomegranate farmland project from ${site.company} at Penukonda, Andhra Pradesh.`}
         crumbs={[{ name: "About", href: "/about" }]}
         image="/images/pom/harvest-table.jpg"
       />
@@ -33,10 +33,10 @@ export default function About() {
               Managed farmland in India has a mixed history: schemes that sold units instead of land, promised returns the crop could never pay, and disappeared before the first harvest.
             </p>
             <p>
-              We delivered and executed {site.sisterProject.name}, a date-palm farm at Palasamudram, Andhra Pradesh, now 100% sold out, to prove there was a better way: land registered in the buyer's name, one professionally run farm, and income that comes from what the farm actually grows.
+              We started Aurchards to prove there is a better way: land registered in the buyer's name, a professionally run farm, and income that comes from what the farm actually grows.
             </p>
             <p>
-              Aurchards takes that model to pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
+              We chose pomegranate, a higher-value, faster-bearing crop that suits the dry Deccan belt. We lead with ownership, harvests across three seasons and honesty about risk, because in a category full of 18% promises, transparency is the premium.
             </p>
           </Reveal>
         </div>
