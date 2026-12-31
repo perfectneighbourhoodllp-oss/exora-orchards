@@ -96,7 +96,7 @@ Use this table with any project you are considering. The right-hand column shows
 | Is there a reserve for bad years? | None | 5% of sales to a crop reserve |
 | What is the water source? | "Plenty of water" with no data | Hydro-geological survey and pump tests before purchase, lined farm ponds, recharge |
 | Who can buy? | Open to NRIs | Resident Indians only |
-| How do I exit? | No clear terms | 5-year lock-in, then continue or assisted resale |
+| How do I exit? | No clear terms | Continue, or assisted resale |
 | What if the developer fails? | Land held by company | Title stays with you throughout |
 
 The details of the agreement and documents are on [our FAQs](/#faq). Do read them with your lawyer.

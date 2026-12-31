@@ -40,7 +40,6 @@ export const site = {
     firstHarvestYear: 2,
     fullBearingYear: 4,
     orchardLifeYears: 15,
-    lockInYears: 5,
     profitShare: { owner: 70, operator: 30 },
   },
 

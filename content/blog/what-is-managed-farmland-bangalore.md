@@ -76,9 +76,9 @@ In the base case, the landowner's share works out to a projected 10–15% a year
 
 In a severe year, the projection shows no payout at all. Pomegranate prices at the mandi swing widely, and disease or water shortage can cut yields sharply. The full process, profit-sharing structure and documents are laid out on [our FAQs](/#faq).
 
-### 5. Lock-in and exit
+### 5. Exit
 
-There is a 5-year lock-in. After that, owners can continue or use assisted resale. Because you own the land, you can also sell it like any other agricultural land, subject to the agreement and local rules.
+Owners can continue or use assisted resale. Because you own the land, you can also sell it like any other agricultural land, subject to the agreement and local rules.
 
 ## Who managed farmland suits, and who it doesn't
 
@@ -110,7 +110,7 @@ Whoever you speak to, including us, these questions separate a sound structure f
 5. **Will I get audited accounts and regular reports?** Ask how often, and in what detail.
 6. **What is the water source?** Ask for borewell yields, pump test results and storage plans.
 7. **What is the developer's track record?** Visit an existing project, not just the sales office.
-8. **How do I exit?** Read the lock-in and resale terms, and what happens if the developer stops.
+8. **How do I exit?** Read the exit and resale terms, and what happens if the developer stops.
 9. **What does the agreement say about termination?** Make sure you can appoint someone else if things go wrong.
 
 Have a lawyer read both the sale deed and the farm management agreement before you sign. For legal and tax questions specific to you, a lawyer or chartered accountant should have the final word.

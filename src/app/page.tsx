@@ -26,7 +26,6 @@ const homeFaqs = [
   "Are returns assured or guaranteed?",
   "Is there an annual maintenance fee from Year 3?",
   "What are the tax benefits on the income?",
-  "What is the lock-in, and what are my options after it?",
 ].map((q) => allFaqs.find((f) => f.q === q)!);
 
 export default function Home() {

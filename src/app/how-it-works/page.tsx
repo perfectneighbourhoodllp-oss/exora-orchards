@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMeta(
   "How It Works",
-  "Buy agricultural land directly from the farmer in your name, sign a farm management agreement, and receive a 70% share of net farm profit from Year 2. Payments, documents, lock-in and exit explained.",
+  "Buy agricultural land directly from the farmer in your name, sign a farm management agreement, and receive a 70% share of net farm profit from Year 2. Payments, documents and exit explained.",
   "/how-it-works",
 );
 
@@ -63,9 +63,9 @@ export default function HowItWorks() {
         <div className="container">
           <Reveal className="section-head">
             <span className="eyebrow">The terms</span>
-            <h2 id="terms-title">Three numbers to understand</h2>
+            <h2 id="terms-title">Two numbers to understand</h2>
           </Reveal>
-          <div className="grid grid-3 m-list">
+          <div className="grid grid-2 m-list">
             <Reveal className="card">
               <div className="usp__value">70 : 30</div>
               <h3>Profit share</h3>
@@ -75,11 +75,6 @@ export default function HowItWorks() {
               <div className="usp__value">2</div>
               <h3>Payments, then none</h3>
               <p>Land to the farmer; development and the first two years of care to us. From Year 3, farm costs come out of harvest proceeds, not your pocket.</p>
-            </Reveal>
-            <Reveal className="card" delay={160}>
-              <div className="usp__value">{site.farm.lockInYears} yrs</div>
-              <h3>Lock-in &amp; exit</h3>
-              <p>After five years: continue at 70:30 or resell to a third party with our help.</p>
             </Reveal>
           </div>
         </div>
